@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T06:56:13.023Z",
+  "lastUpdated": "2026-11-29T18:37:17.632Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,46 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - China",
+      "link": "https://www.ransomware.live/id/VW5rbm93biAtIENoaW5hQFZleHkgUmFuc29td2FyZQ",
+      "pubDate": "Sun, 29 Nov 2026 10:05:29 +0000",
+      "summary": "No description....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Bulgaria",
+      "link": "https://www.ransomware.live/id/VW5rbm93biAtIEJ1bGdhcmlhQFZleHkgUmFuc29td2FyZQ",
+      "pubDate": "Sun, 29 Nov 2026 10:05:09 +0000",
+      "summary": "No description....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Germany",
+      "link": "https://www.ransomware.live/id/VW5rbm93biAtIEdlcm1hbnlAVmV4eSBSYW5zb213YXJl",
+      "pubDate": "Sun, 29 Nov 2026 10:04:49 +0000",
+      "summary": "No description....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Italy",
+      "link": "https://www.ransomware.live/id/VW5rbm93biAtIEl0YWx5QFZleHkgUmFuc29td2FyZQ",
+      "pubDate": "Sun, 29 Nov 2026 10:04:29 +0000",
+      "summary": "No description....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Incransom has just published a new victim : Samlut and Company, P.A.",
       "link": "https://www.ransomware.live/id/U2FtbHV0IGFuZCBDb21wYW55LCBQLkEuQGluY3JhbnNvbQ",
       "pubDate": "Fri, 27 Nov 2026 23:00:19 +0000",
@@ -449,16 +489,6 @@
       "link": "https://www.ransomware.live/id/Zml3ZWFsdGguY29tQGluY3JhbnNvbQ",
       "pubDate": "Tue, 24 Nov 2026 11:39:16 +0000",
       "summary": "Foundations Investment Advisors, LLC is a private American investment advisory firm (registered with the SEC, headquartered in Phoenix, Arizona) that operates as a B2B platform for independent financial advisors in the United States....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Lowell Foods",
-      "link": "https://www.ransomware.live/id/TG93ZWxsIEZvb2RzQGluY3JhbnNvbQ",
-      "pubDate": "Mon, 23 Nov 2026 16:11:48 +0000",
-      "summary": "Lowell International Foods is an importer and distributor of Polish and other European foods, headquartered in Franklin Park, Illinois. The company offers a wide range of products including preserves, dairy, meats, traditional Polish dishes, and specialty items from various European countries. With ...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
