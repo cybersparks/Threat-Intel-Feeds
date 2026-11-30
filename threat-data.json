@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-11-29T18:37:17.632Z",
+  "lastUpdated": "2026-11-30T01:52:18.889Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
+    {
+      "title": "Decathlon - 137,535 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/Decathlon",
+      "pubDate": "Sun, 29 Nov 2026 23:50:14 Z",
+      "summary": "In November 2026, French sporting goods retailer Decathlon suffered a data breach at one of its external service providers. The data was subsequently ...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "137,535 ",
+        "137,535"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
     {
       "title": "Bromcom - 355,051 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/Bromcom",
@@ -248,22 +261,59 @@
       ],
       "isBreach": true,
       "isRansomware": false
-    },
-    {
-      "title": "Chess.com (2026) - 4,653,212 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/Chess2026",
-      "pubDate": "Sun, 13 Sep 2026 13:09:11 Z",
-      "summary": "In August 2026, millions of records allegedly sourced from Chess.com were posted online. The data contained 7.3M rows with 4.6M unique email addresses...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "202",
-        "202"
-      ],
-      "isBreach": true,
-      "isRansomware": false
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : NeedThese",
+      "link": "https://www.ransomware.live/id/TmVlZFRoZXNlQGluY3JhbnNvbQ",
+      "pubDate": "Mon, 30 Nov 2026 00:56:10 +0000",
+      "summary": "NeedThese is a technology systems integrator specializing in providing innovative technology solutions to school districts across the nation for over 25 years. They offer a wide range of products and services, including hardware, software, professional development, and AI-driven solutions, aimed at ...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Koba Kensetsu Co., Ltd.",
+      "link": "https://www.ransomware.live/id/S29iYSBLZW5zZXRzdSBDby4sIEx0ZC5AaW5jcmFuc29t",
+      "pubDate": "Mon, 30 Nov 2026 00:55:51 +0000",
+      "summary": "\"Koba Kensetsu\" (Koba Construction; in Japanese: 株式会社コバ建設) is a Japanese general contractor based in Tokyo—a family-owned business.\r\n\r\nIt was founded in March 1975 as a private firm called \"Kobayashi Kensetsu.\" The legal entity was incorporated in June 1978....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Myler & Szczypka",
+      "link": "https://www.ransomware.live/id/TXlsZXIgJiBTemN6eXBrYUBpbmNyYW5zb20",
+      "pubDate": "Mon, 30 Nov 2026 00:55:32 +0000",
+      "summary": "With over 25 years experience, we can help you with all your accounting needs. We are excited to announce that we have opened an additional office in Downtown Northville, and moved our Ann Arbor office to a different suite within Domino's Farms. Please refer to the Contacts page for our new addresse...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Sakurai Trading Co., Ltd.",
+      "link": "https://www.ransomware.live/id/U2FrdXJhaSBUcmFkaW5nIENvLiwgTHRkLkBpbmNyYW5zb20",
+      "pubDate": "Mon, 30 Nov 2026 00:55:13 +0000",
+      "summary": "株式会社 桜井製作所 specializes in precision parts processing and machine tool development, aiming to contribute to a prosperous society. They offer a range of products including multi-head 3D printers and custom modeling services, catering to diverse client needs. Their machine tools division develops innov...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Arrows Corporation Co., Ltd.",
+      "link": "https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20",
+      "pubDate": "Mon, 30 Nov 2026 00:54:54 +0000",
+      "summary": "Arrows Corporation began its operations in July 2006 as an insurance business.\r\n\r\nSince then, we have expanded our business to include solar power generation, energy storage systems, Home Energy Management Systems (HEMS), all-electric home solutions, and home renovation services.\r\n\r\nIn response to c...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - China",
       "link": "https://www.ransomware.live/id/VW5rbm93biAtIENoaW5hQFZleHkgUmFuc29td2FyZQ",
