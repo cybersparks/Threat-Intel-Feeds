@@ -1,7 +1,33 @@
 {
-  "lastUpdated": "2026-12-01T09:19:24.993Z",
+  "lastUpdated": "2026-12-02T07:46:05.992Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
+    {
+      "title": "BreachForums (2026) - 711,462 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/BreachForums2026",
+      "pubDate": "Wed, 02 Dec 2026 06:50:23 Z",
+      "summary": "In December 2026, a recent incarnation of the BreachForums hacking forum was breached by a rival forum and its data published publicly. The data inclu...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "202",
+        "202"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
+    {
+      "title": "ARTE - 576,724 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/ARTE",
+      "pubDate": "Wed, 02 Dec 2026 05:03:09 Z",
+      "summary": "In November 2026, data from several services operated by the French-German broadcaster ARTE was published to a public hacking forum. The data included...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "576,724 ",
+        "576,724"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
     {
       "title": "Decathlon - 137,535 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/Decathlon",
@@ -235,35 +261,49 @@
       ],
       "isBreach": true,
       "isRansomware": false
-    },
-    {
-      "title": "LimeLeads - 17,838,396 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/LimeLeads",
-      "pubDate": "Tue, 22 Sep 2026 08:02:37 Z",
-      "summary": "In 2019, the now-defunct B2B marketing leads database service LimeLeads suffered a data breach due to an exposed, unsecured Elasticsearch server. The ...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "17,838,396 ",
-        "17,838,396"
-      ],
-      "isBreach": true,
-      "isRansomware": false
-    },
-    {
-      "title": "Burger King Russia - 3,155,792 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/BurgerKingRussia",
-      "pubDate": "Mon, 21 Sep 2026 13:54:00 Z",
-      "summary": "In October 2024, news of a data breach exposing Burger King Russia customers broke following an August attack on the Mindbox marketing automation plat...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "3,155,792 ",
-        "3,155,792"
-      ],
-      "isBreach": true,
-      "isRansomware": false
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Accenture",
+      "link": "https://www.ransomware.live/id/QWNjZW50dXJlQGluY3JhbnNvbQ",
+      "pubDate": "Wed, 02 Dec 2026 01:19:46 +0000",
+      "summary": "Accenture (accenture.com) is one of the world’s largest international companies in the fields of management consulting, information technology, and outsourcing.\r\nDuring the attack, over 35 GB of the company’s files were obtained, as well as files belonging to companies for which Accenture served as ...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : Shook, Hardy & Bacon",
+      "link": "https://www.ransomware.live/id/U2hvb2ssIEhhcmR5ICYgQmFjb25AU2lsZW50UmFuc29tR3JvdXA",
+      "pubDate": "Wed, 02 Dec 2026 00:17:02 +0000",
+      "summary": "They offered $3.600.000 to keep the data from being published.Shook, Hardy & Bacon founded in 1889 and…...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : B... P...",
+      "link": "https://www.ransomware.live/id/Qi4uLiBQLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
+      "pubDate": "Tue, 01 Dec 2026 18:01:20 +0000",
+      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : angleritech",
+      "link": "https://www.ransomware.live/id/YW5nbGVyaXRlY2hAaW5jcmFuc29t",
+      "pubDate": "Tue, 01 Dec 2026 11:51:21 +0000",
+      "summary": "ANGLER Technologies is an international IT company specializing in software development, web and mobile application development, IT consulting, and digital business solutions. The company provides custom software development, business process automation, software testing, cloud technology solutions,...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : vitalitydermatology.com",
       "link": "https://www.ransomware.live/id/dml0YWxpdHlkZXJtYXRvbG9neS5jb21AaW5jcmFuc29t",
@@ -409,96 +449,6 @@
       "link": "https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20",
       "pubDate": "Mon, 30 Nov 2026 00:54:54 +0000",
       "summary": "Arrows Corporation began its operations in July 2006 as an insurance business.\r\n\r\nSince then, we have expanded our business to include solar power generation, energy storage systems, Home Energy Management Systems (HEMS), all-electric home solutions, and home renovation services.\r\n\r\nIn response to c...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - China",
-      "link": "https://www.ransomware.live/id/VW5rbm93biAtIENoaW5hQFZleHkgUmFuc29td2FyZQ",
-      "pubDate": "Sun, 29 Nov 2026 10:05:29 +0000",
-      "summary": "No description....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Bulgaria",
-      "link": "https://www.ransomware.live/id/VW5rbm93biAtIEJ1bGdhcmlhQFZleHkgUmFuc29td2FyZQ",
-      "pubDate": "Sun, 29 Nov 2026 10:05:09 +0000",
-      "summary": "No description....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Germany",
-      "link": "https://www.ransomware.live/id/VW5rbm93biAtIEdlcm1hbnlAVmV4eSBSYW5zb213YXJl",
-      "pubDate": "Sun, 29 Nov 2026 10:04:49 +0000",
-      "summary": "No description....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Italy",
-      "link": "https://www.ransomware.live/id/VW5rbm93biAtIEl0YWx5QFZleHkgUmFuc29td2FyZQ",
-      "pubDate": "Sun, 29 Nov 2026 10:04:29 +0000",
-      "summary": "No description....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Samlut and Company, P.A.",
-      "link": "https://www.ransomware.live/id/U2FtbHV0IGFuZCBDb21wYW55LCBQLkEuQGluY3JhbnNvbQ",
-      "pubDate": "Fri, 27 Nov 2026 23:00:19 +0000",
-      "summary": "Samlut & Company, PA is an American accounting and auditing firm founded in 1997....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Cinelandia S.p.A",
-      "link": "https://www.ransomware.live/id/Q2luZWxhbmRpYSBTLnAuQUBpbmNyYW5zb20",
-      "pubDate": "Fri, 27 Nov 2026 21:46:09 +0000",
-      "summary": "Cinelandia S.p.A. is an Italian company that owns a large chain of modern multiplex cinemas and entertainment centers....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Brit Ltd / Brit Insurance (britinsurance.com)",
-      "link": "https://www.ransomware.live/id/QnJpdCBMdGQgLyBCcml0IEluc3VyYW5jZSAoYnJpdGluc3VyYW5jZS5jb20pQGluY3JhbnNvbQ",
-      "pubDate": "Fri, 27 Nov 2026 16:10:45 +0000",
-      "summary": "Brit Group Holdings Limited is a large international group operating in the commercial insurance and reinsurance sector, with its headquarters in London, United Kingdom....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Whitearmor has just published a new victim : Eversource",
-      "link": "https://www.ransomware.live/id/RXZlcnNvdXJjZUBXaGl0ZWFybW9y",
-      "pubDate": "Thu, 26 Nov 2026 23:33:19 +0000",
-      "summary": "Greetings,\n\nEversource is a regulated electric, natural gas, and water utility serving Connecticut, Massachusetts, and New Hampshire. Its 2025 annual revenue was $13.55 billion, a 13.8% year-over-year increase.\n\nWe hold 54,557 named Eversource customers and landowners across CT/MA/NH, addresses, pho...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : Norris McLaughlin",
-      "link": "https://www.ransomware.live/id/Tm9ycmlzIE1jTGF1Z2hsaW5AU2lsZW50UmFuc29tR3JvdXA",
-      "pubDate": "Wed, 25 Nov 2026 20:33:22 +0000",
-      "summary": "Once a humble two-man practice, Norris McLaughlin has remained a firm committed to serving their clien…...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
