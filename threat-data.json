@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-02T07:46:05.992Z",
+  "lastUpdated": "2026-12-03T12:24:53.517Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
+    {
+      "title": "LifeStance - 1,683,676 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/LifeStance",
+      "pubDate": "Wed, 02 Dec 2026 20:04:17 Z",
+      "summary": "In December 2026, the Redwire ransomware group published data they claimed to have obtained from LifeStance Health. The group sent emails directly to ...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "1,683,676 ",
+        "1,683,676"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
     {
       "title": "BreachForums (2026) - 711,462 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/BreachForums2026",
@@ -248,22 +261,69 @@
       ],
       "isBreach": true,
       "isRansomware": false
-    },
-    {
-      "title": "Medela - 423,947 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/Medela",
-      "pubDate": "Wed, 30 Sep 2026 11:48:28 Z",
-      "summary": "In September 2026, Swiss medical device company Medela was the target of a ShinyHunters \"pay or leak\" extortion campaign. The data allegedly obtained ...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "423,947 ",
-        "423,947"
-      ],
-      "isBreach": true,
-      "isRansomware": false
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : nvidia.com",
+      "link": "https://www.ransomware.live/id/bnZpZGlhLmNvbUBpbmNyYW5zb20",
+      "pubDate": "Thu, 03 Dec 2026 06:28:45 +0000",
+      "summary": "Notification of an Information Security Incident\r\nWe are reporting an incident involving unauthorized access to confidential Nvidia materials. \r\nIt is important to understand that this is a new event and has nothing to do with the news of past weeks.\r\nAs a result of the incident, the following categ...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : G...",
+      "link": "https://www.ransomware.live/id/Ry4uLkBTaWxlbnRSYW5zb21Hcm91cA",
+      "pubDate": "Wed, 02 Dec 2026 20:11:17 +0000",
+      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Whitearmor has just published a new victim : Hospital Albert Einstein",
+      "link": "https://www.ransomware.live/id/SG9zcGl0YWwgQWxiZXJ0IEVpbnN0ZWluQFdoaXRlYXJtb3I",
+      "pubDate": "Wed, 02 Dec 2026 18:14:28 +0000",
+      "summary": "Hospital Israelita Albert Einstein is Brazil's most prestigious private hospital network — a São Paulo-based nonprofit running the country's top-ranked hospital, multiple clinics, a medical school, and research institute. Second-largest healthcare company in Brazil, annual revenue around $5.1 billio...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Everest has just published a new victim : Everest Leak: 15 Companies, 6.1 TB",
+      "link": "https://www.ransomware.live/id/RXZlcmVzdCBMZWFrOiAxNSBDb21wYW5pZXMsIDYuMSBUQkBldmVyZXN0",
+      "pubDate": "Wed, 02 Dec 2026 17:55:51 +0000",
+      "summary": "[AI generated] N/A\n\nThe phrase \"Everest Leak: 15 Companies, 6.1 TB\" is not itself a company—it appears to be a description or title referencing a data leak attributed to the Everest ransomware/extortion group, allegedly involving stolen data (6.1 terabytes) from 15 separate victim organizations. Wit...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Ransomhouse has just published a new victim : Shanghai Pharmaceuticals (SPH)",
+      "link": "https://www.ransomware.live/id/U2hhbmdoYWkgUGhhcm1hY2V1dGljYWxzIChTUEgpQHJhbnNvbWhvdXNl",
+      "pubDate": "Wed, 02 Dec 2026 15:00:53 +0000",
+      "summary": "SHAPHAR (shaphar.com) is a China-based pharmaceutical company specializing in the international trade of pharmaceuticals and medical devices. As part of Shanghai Pharmaceuticals Holding Co., Ltd., the company is engaged in the import, export, and distribution of pharmaceutical products. Its core bus...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Ransomhouse has just published a new victim : Zimmer + Rohde",
+      "link": "https://www.ransomware.live/id/WmltbWVyICsgUm9oZGVAcmFuc29taG91c2U",
+      "pubDate": "Wed, 02 Dec 2026 13:14:02 +0000",
+      "summary": "Zimmer + Rohde is a modern textile publisher specializing in luxurious upholstery fabrics, curtains, and wall coverings, blending tradition and innovation since 1899. The company offers a diverse range of high-quality furnishing textiles that cater to various design styles, including timeless German...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : Accenture",
       "link": "https://www.ransomware.live/id/QWNjZW50dXJlQGluY3JhbnNvbQ",
@@ -389,66 +449,6 @@
       "link": "https://www.ransomware.live/id/ZG1mLm1lZC5zYUBCbGFjay1Fcmlz",
       "pubDate": "Mon, 30 Nov 2026 15:20:52 +0000",
       "summary": "DR. MOHAMMAD AL-FAGIH HOSPITAL (dmf.med.sa) We have compromised the core network infrastructure, internal domains, and clinical data repositories of Dr. Mohammad Al-Fagih Hospital, securing access across critical servers and operational segments—including Domain Controllers (DC-02.DMFH.LOCAL, DC-01....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Porter Engigoneering",
-      "link": "https://www.ransomware.live/id/UG9ydGVyIEVuZ2lnb25lZXJpbmdAaW5jcmFuc29t",
-      "pubDate": "Mon, 30 Nov 2026 09:16:27 +0000",
-      "summary": "# Porter Engineering Limited\r\n\r\n**Industry:** Sawmill Scanning, Optimization & Process Control Systems\r\n**Headquarters:** Richmond, British Columbia, Canada\r\n**Founded:** 1971\r\n**Ownership:** Employee-Owned (Private)\r\n**Revenue:** CAD $14.7 Million (FY2025)\r\n**Employees:** 39\r\n\r\n---\r\n\r\n## Summary\r\n\r...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : NeedThese",
-      "link": "https://www.ransomware.live/id/TmVlZFRoZXNlQGluY3JhbnNvbQ",
-      "pubDate": "Mon, 30 Nov 2026 00:56:10 +0000",
-      "summary": "NeedThese is a technology systems integrator specializing in providing innovative technology solutions to school districts across the nation for over 25 years. They offer a wide range of products and services, including hardware, software, professional development, and AI-driven solutions, aimed at ...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Koba Kensetsu Co., Ltd.",
-      "link": "https://www.ransomware.live/id/S29iYSBLZW5zZXRzdSBDby4sIEx0ZC5AaW5jcmFuc29t",
-      "pubDate": "Mon, 30 Nov 2026 00:55:51 +0000",
-      "summary": "\"Koba Kensetsu\" (Koba Construction; in Japanese: 株式会社コバ建設) is a Japanese general contractor based in Tokyo—a family-owned business.\r\n\r\nIt was founded in March 1975 as a private firm called \"Kobayashi Kensetsu.\" The legal entity was incorporated in June 1978....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Myler & Szczypka",
-      "link": "https://www.ransomware.live/id/TXlsZXIgJiBTemN6eXBrYUBpbmNyYW5zb20",
-      "pubDate": "Mon, 30 Nov 2026 00:55:32 +0000",
-      "summary": "With over 25 years experience, we can help you with all your accounting needs. We are excited to announce that we have opened an additional office in Downtown Northville, and moved our Ann Arbor office to a different suite within Domino's Farms. Please refer to the Contacts page for our new addresse...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Sakurai Trading Co., Ltd.",
-      "link": "https://www.ransomware.live/id/U2FrdXJhaSBUcmFkaW5nIENvLiwgTHRkLkBpbmNyYW5zb20",
-      "pubDate": "Mon, 30 Nov 2026 00:55:13 +0000",
-      "summary": "株式会社 桜井製作所 specializes in precision parts processing and machine tool development, aiming to contribute to a prosperous society. They offer a range of products including multi-head 3D printers and custom modeling services, catering to diverse client needs. Their machine tools division develops innov...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Arrows Corporation Co., Ltd.",
-      "link": "https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20",
-      "pubDate": "Mon, 30 Nov 2026 00:54:54 +0000",
-      "summary": "Arrows Corporation began its operations in July 2006 as an insurance business.\r\n\r\nSince then, we have expanded our business to include solar power generation, energy storage systems, Home Energy Management Systems (HEMS), all-electric home solutions, and home renovation services.\r\n\r\nIn response to c...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
