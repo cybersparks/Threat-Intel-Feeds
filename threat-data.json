@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T08:43:15.991Z",
+  "lastUpdated": "2026-12-04T18:52:52.030Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,16 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Incransom has just published a new victim : logangrowth.com",
+      "link": "https://www.ransomware.live/id/bG9nYW5ncm93dGguY29tQGluY3JhbnNvbQ",
+      "pubDate": "Fri, 04 Dec 2026 14:43:10 +0000",
+      "summary": "150+gb contract/client data...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Silentransomgroup has just published a new victim : R... E...",
       "link": "https://www.ransomware.live/id/Ui4uLiBFLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
       "pubDate": "Fri, 04 Dec 2026 00:58:37 +0000",
@@ -389,26 +399,6 @@
       "link": "https://www.ransomware.live/id/WmltbWVyICsgUm9oZGVAcmFuc29taG91c2U",
       "pubDate": "Wed, 02 Dec 2026 13:14:02 +0000",
       "summary": "Zimmer + Rohde is a modern textile publisher specializing in luxurious upholstery fabrics, curtains, and wall coverings, blending tradition and innovation since 1899. The company offers a diverse range of high-quality furnishing textiles that cater to various design styles, including timeless German...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Accenture",
-      "link": "https://www.ransomware.live/id/QWNjZW50dXJlQGluY3JhbnNvbQ",
-      "pubDate": "Wed, 02 Dec 2026 01:19:46 +0000",
-      "summary": "Accenture (accenture.com) is one of the world’s largest international companies in the fields of management consulting, information technology, and outsourcing.\r\nDuring the attack, over 35 GB of the company’s files were obtained, as well as files belonging to companies for which Accenture served as ...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : Shook, Hardy & Bacon",
-      "link": "https://www.ransomware.live/id/U2hvb2ssIEhhcmR5ICYgQmFjb25AU2lsZW50UmFuc29tR3JvdXA",
-      "pubDate": "Wed, 02 Dec 2026 00:17:02 +0000",
-      "summary": "They offered $3.600.000 to keep the data from being published.Shook, Hardy & Bacon founded in 1889 and…...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
