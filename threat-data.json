@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:08:23.433Z",
+  "lastUpdated": "2026-12-05T22:14:03.306Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,16 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : UNKNOWN - United States",
+      "link": "https://www.ransomware.live/id/VU5LTk9XTiAtIFVuaXRlZCBTdGF0ZXNAVmV4eSBSYW5zb213YXJl",
+      "pubDate": "Sat, 05 Dec 2026 16:56:20 +0000",
+      "summary": "No description....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Silentransomgroup has just published a new victim : L... G...",
       "link": "https://www.ransomware.live/id/TC4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
       "pubDate": "Fri, 04 Dec 2026 21:30:22 +0000",
@@ -288,26 +298,6 @@
       "title": "🏴‍☠️ Silentransomgroup has just published a new victim : R... E...",
       "link": "https://www.ransomware.live/id/Ui4uLiBFLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
       "pubDate": "Fri, 04 Dec 2026 00:58:37 +0000",
-      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : P... B...",
-      "link": "https://www.ransomware.live/id/UC4uLiBCLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
-      "pubDate": "Fri, 04 Dec 2026 00:57:46 +0000",
-      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : P... C...",
-      "link": "https://www.ransomware.live/id/UC4uLiBDLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
-      "pubDate": "Fri, 04 Dec 2026 00:57:23 +0000",
       "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
