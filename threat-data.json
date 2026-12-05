@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T18:52:52.030Z",
+  "lastUpdated": "2026-12-05T02:22:04.679Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,16 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : L... G...",
+      "link": "https://www.ransomware.live/id/TC4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
+      "pubDate": "Fri, 04 Dec 2026 21:30:22 +0000",
+      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Incransom has just published a new victim : logangrowth.com",
       "link": "https://www.ransomware.live/id/bG9nYW5ncm93dGguY29tQGluY3JhbnNvbQ",
       "pubDate": "Fri, 04 Dec 2026 14:43:10 +0000",
@@ -329,76 +339,6 @@
       "link": "https://www.ransomware.live/id/UXVhcmxlcyAmIEJyYWR5QFNpbGVudFJhbnNvbUdyb3Vw",
       "pubDate": "Thu, 03 Dec 2026 18:30:03 +0000",
       "summary": "[AI generated] Quarles & Brady LLP is a full-service law firm headquartered in Milwaukee, Wisconsin, United States. Founded in 1892, it operates in the legal services industry, providing counsel in areas such as corporate law, litigation, intellectual property, health care, real estate, labor and em...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : semper solaris",
-      "link": "https://www.ransomware.live/id/c2VtcGVyIHNvbGFyaXNAaW5jcmFuc29t",
-      "pubDate": "Thu, 03 Dec 2026 16:48:02 +0000",
-      "summary": "300gb...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : nvidia.com",
-      "link": "https://www.ransomware.live/id/bnZpZGlhLmNvbUBpbmNyYW5zb20",
-      "pubDate": "Thu, 03 Dec 2026 06:28:45 +0000",
-      "summary": "Notification of an Information Security Incident\r\nWe are reporting an incident involving unauthorized access to confidential Nvidia materials. \r\nIt is important to understand that this is a new event and has nothing to do with the news of past weeks.\r\nAs a result of the incident, the following categ...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : G...",
-      "link": "https://www.ransomware.live/id/Ry4uLkBTaWxlbnRSYW5zb21Hcm91cA",
-      "pubDate": "Wed, 02 Dec 2026 20:11:17 +0000",
-      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Whitearmor has just published a new victim : Hospital Albert Einstein",
-      "link": "https://www.ransomware.live/id/SG9zcGl0YWwgQWxiZXJ0IEVpbnN0ZWluQFdoaXRlYXJtb3I",
-      "pubDate": "Wed, 02 Dec 2026 18:14:28 +0000",
-      "summary": "Hospital Israelita Albert Einstein is Brazil's most prestigious private hospital network — a São Paulo-based nonprofit running the country's top-ranked hospital, multiple clinics, a medical school, and research institute. Second-largest healthcare company in Brazil, annual revenue around $5.1 billio...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Everest has just published a new victim : Everest Leak: 15 Companies, 6.1 TB",
-      "link": "https://www.ransomware.live/id/RXZlcmVzdCBMZWFrOiAxNSBDb21wYW5pZXMsIDYuMSBUQkBldmVyZXN0",
-      "pubDate": "Wed, 02 Dec 2026 17:55:51 +0000",
-      "summary": "[AI generated] N/A\n\nThe phrase \"Everest Leak: 15 Companies, 6.1 TB\" is not itself a company—it appears to be a description or title referencing a data leak attributed to the Everest ransomware/extortion group, allegedly involving stolen data (6.1 terabytes) from 15 separate victim organizations. Wit...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Ransomhouse has just published a new victim : Shanghai Pharmaceuticals (SPH)",
-      "link": "https://www.ransomware.live/id/U2hhbmdoYWkgUGhhcm1hY2V1dGljYWxzIChTUEgpQHJhbnNvbWhvdXNl",
-      "pubDate": "Wed, 02 Dec 2026 15:00:53 +0000",
-      "summary": "SHAPHAR (shaphar.com) is a China-based pharmaceutical company specializing in the international trade of pharmaceuticals and medical devices. As part of Shanghai Pharmaceuticals Holding Co., Ltd., the company is engaged in the import, export, and distribution of pharmaceutical products. Its core bus...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Ransomhouse has just published a new victim : Zimmer + Rohde",
-      "link": "https://www.ransomware.live/id/WmltbWVyICsgUm9oZGVAcmFuc29taG91c2U",
-      "pubDate": "Wed, 02 Dec 2026 13:14:02 +0000",
-      "summary": "Zimmer + Rohde is a modern textile publisher specializing in luxurious upholstery fabrics, curtains, and wall coverings, blending tradition and innovation since 1899. The company offers a diverse range of high-quality furnishing textiles that cater to various design styles, including timeless German...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
