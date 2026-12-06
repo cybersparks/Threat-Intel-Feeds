@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T07:00:08.851Z",
+  "lastUpdated": "2026-12-06T18:37:46.972Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : L",
+      "link": "https://www.ransomware.live/id/TEBpbmNyYW5zb20",
+      "pubDate": "Sun, 06 Dec 2026 12:31:34 +0000",
+      "summary": "Vanaire specializes in designing, manufacturing, and installing air pollution control solutions, including fume scrubbers and ventilation equipment. Their products cater to various industries such as chemical manufacturing, pharmaceuticals, food processing, and municipal wastewater treatment. The co...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Vexy ransomware has just published a new victim : UNKNOWN - United States",
       "link": "https://www.ransomware.live/id/VU5LTk9XTiAtIFVuaXRlZCBTdGF0ZXNAVmV4eSBSYW5zb213YXJl",
