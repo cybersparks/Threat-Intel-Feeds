@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T18:37:46.972Z",
+  "lastUpdated": "2026-12-07T01:48:04.456Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,36 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : nycers.org",
+      "link": "https://www.ransomware.live/id/bnljZXJzLm9yZ0BpbmNyYW5zb20",
+      "pubDate": "Sun, 06 Dec 2026 22:39:39 +0000",
+      "summary": "Nycers.org is the official website of the New York City Employees' Retirement System (NYCERS).\r\nIt is a public pension fund, established in 1920, that manages retirement savings and benefit payments for more than 430,000 current and former New York City municipal employees (including transit workers...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Spain",
+      "link": "https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ",
+      "pubDate": "Sun, 06 Dec 2026 21:03:14 +0000",
+      "summary": "Data that is not linked or affiliated with any company, organization, or entity....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Belgium",
+      "link": "https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl",
+      "pubDate": "Sun, 06 Dec 2026 21:02:54 +0000",
+      "summary": "Data that is not linked or affiliated with any company, organization, or entity....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : L",
       "link": "https://www.ransomware.live/id/TEBpbmNyYW5zb20",
