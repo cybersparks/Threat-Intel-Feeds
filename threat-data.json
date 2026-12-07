@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-07T01:48:04.456Z",
+  "lastUpdated": "2026-12-07T16:47:50.712Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
+    {
+      "title": "DoorDash (2026) - 273,905,108 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/DoorDash2026",
+      "pubDate": "Mon, 07 Dec 2026 06:46:10 Z",
+      "summary": "In November 2026, DoorDash identified an AI-powered cyberattack and subsequent data breach they believe commenced in October. A group calling themselv...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "202",
+        "202"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
     {
       "title": "LifeStance - 1,683,676 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/LifeStance",
@@ -248,22 +261,29 @@
       ],
       "isBreach": true,
       "isRansomware": false
-    },
-    {
-      "title": "Angel One - 6,765,054 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/AngelOne",
-      "pubDate": "Wed, 07 Oct 2026 03:45:31 Z",
-      "summary": "In July 2024, the Indian stock brokerage firm Angel One confirmed that data leaked online related to a breach that occurred in April 2023. The leaked ...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "6,765,054 ",
-        "6,765,054"
-      ],
-      "isBreach": true,
-      "isRansomware": false
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Primadonna",
+      "link": "https://www.ransomware.live/id/UHJpbWFkb25uYUBpbmNyYW5zb20",
+      "pubDate": "Mon, 07 Dec 2026 16:09:45 +0000",
+      "summary": "PRIMADONNA SpA is an Italian fashion brand that creates women's shoes and accessories for style-conscious shoppers. They design trendy footwear and matching bags that help women look and feel great. From casual sneakers to dressy heels, PRIMADONNA offers affordable fashion pieces that work for every...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : paloaltou.edu",
+      "link": "https://www.ransomware.live/id/cGFsb2FsdG91LmVkdUBpbmNyYW5zb20",
+      "pubDate": "Mon, 07 Dec 2026 15:42:04 +0000",
+      "summary": "Palo Alto University is a private, non-profit university located in Palo Alto, California, with two campus locations in Palo Alto and Mountain View in the heart of the San Francisco Bay Area. Founded in 1975 as the Pacific Graduate School of Psychology, the institution was re-incorporated as Palo Al...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : nycers.org",
       "link": "https://www.ransomware.live/id/bnljZXJzLm9yZ0BpbmNyYW5zb20",
@@ -319,16 +339,6 @@
       "link": "https://www.ransomware.live/id/TC4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
       "pubDate": "Fri, 04 Dec 2026 21:30:22 +0000",
       "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : logangrowth.com",
-      "link": "https://www.ransomware.live/id/bG9nYW5ncm93dGguY29tQGluY3JhbnNvbQ",
-      "pubDate": "Fri, 04 Dec 2026 14:43:10 +0000",
-      "summary": "150+gb contract/client data...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
