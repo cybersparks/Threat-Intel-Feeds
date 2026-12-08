@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T16:47:50.712Z",
+  "lastUpdated": "2026-12-08T06:42:17.235Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,76 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Maerki Baumann & Co. AG",
+      "link": "https://www.ransomware.live/id/TWFlcmtpIEJhdW1hbm4gJiBDby4gQUdAaW5jcmFuc29t",
+      "pubDate": "Mon, 07 Dec 2026 20:11:46 +0000",
+      "summary": "# Maerki Baumann & Co. AG\r\n\r\n**Maerki Baumann & Co. AG** is an independent, family-owned Swiss private bank founded in 1932 and headquartered in Zurich. Guided by its core philosophy of *\"safety over return,\"* the bank specializes in traditional wealth management alongside modern digital asset servi...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : H...n",
+      "link": "https://www.ransomware.live/id/SC4uLm5AU2lsZW50UmFuc29tR3JvdXA",
+      "pubDate": "Mon, 07 Dec 2026 20:00:10 +0000",
+      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : C... G...",
+      "link": "https://www.ransomware.live/id/Qy4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
+      "pubDate": "Mon, 07 Dec 2026 19:59:46 +0000",
+      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Ransomhouse has just published a new victim : ACCURATE FASTENERS LTD",
+      "link": "https://www.ransomware.live/id/QUNDVVJBVEUgRkFTVEVORVJTIExUREByYW5zb21ob3VzZQ",
+      "pubDate": "Mon, 07 Dec 2026 17:48:56 +0000",
+      "summary": "Accurate Fasteners Ltd. is a Canadian distributor of industrial fasteners and hardware products, headquartered in Concord, Ontario. Since 1976, the company has supplied a broad portfolio of products, including bolts, screws, nuts, washers, rivets, pins, threaded rods, studs, and specialty fasteners,...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Ransomhouse has just published a new victim : Southwest Recovery Services",
+      "link": "https://www.ransomware.live/id/U291dGh3ZXN0IFJlY292ZXJ5IFNlcnZpY2VzQHJhbnNvbWhvdXNl",
+      "pubDate": "Mon, 07 Dec 2026 17:48:18 +0000",
+      "summary": "Southwest Recovery Services, LLC is a U.S.-based financial services firm specializing in debt collection, accounts receivable management, and financial business process outsourcing (BPO). Founded in 2004 and headquartered in Addison, Texas, the company delivers commercial and consumer debt recovery ...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : SelviCie",
+      "link": "https://www.ransomware.live/id/U2VsdmlDaWVAaW5jcmFuc29t",
+      "pubDate": "Mon, 07 Dec 2026 17:44:41 +0000",
+      "summary": "https://www.selvi.ch\r\nSWISS PRIVATE BANKING BOUTIQUE\r\n50 gb...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Cardialysis B.V.",
+      "link": "https://www.ransomware.live/id/Q2FyZGlhbHlzaXMgQi5WLkBpbmNyYW5zb20",
+      "pubDate": "Mon, 07 Dec 2026 17:44:22 +0000",
+      "summary": "www.cardialysis.nl\r\n150 gb...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : Primadonna",
       "link": "https://www.ransomware.live/id/UHJpbWFkb25uYUBpbmNyYW5zb20",
