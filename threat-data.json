@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T06:42:17.235Z",
+  "lastUpdated": "2026-12-08T21:50:57.641Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,26 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : K... C...",
+      "link": "https://www.ransomware.live/id/Sy4uLiBDLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
+      "pubDate": "Tue, 08 Dec 2026 19:58:26 +0000",
+      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : Y... C...",
+      "link": "https://www.ransomware.live/id/WS4uLiBDLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
+      "pubDate": "Tue, 08 Dec 2026 19:57:10 +0000",
+      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : Maerki Baumann & Co. AG",
       "link": "https://www.ransomware.live/id/TWFlcmtpIEJhdW1hbm4gJiBDby4gQUdAaW5jcmFuc29t",
