@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:50:57.641Z",
+  "lastUpdated": "2026-12-09T10:53:07.313Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,26 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : laralawfirm.com",
+      "link": "https://www.ransomware.live/id/bGFyYWxhd2Zpcm0uY29tQGluY3JhbnNvbQ",
+      "pubDate": "Wed, 09 Dec 2026 08:39:44 +0000",
+      "summary": "50 GB of case files / passports / IDs / client data...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Radiologie et Imagerie médicale de la Capitale",
+      "link": "https://www.ransomware.live/id/UmFkaW9sb2dpZSBldCBJbWFnZXJpZSBtw6lkaWNhbGUgZGUgbGEgQ2FwaXRhbGVAaW5jcmFuc29t",
+      "pubDate": "Wed, 09 Dec 2026 02:42:05 +0000",
+      "summary": "Radiologie de la Capitale is a leading radiology clinic in Quebec, formerly known as RIMC, offering a wide range of diagnostic services including ultrasound, mammography, CT scans, and virtual colonoscopy. The clinic is dedicated to providing exceptional radiology services with a focus on patient ca...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Silentransomgroup has just published a new victim : K... C...",
       "link": "https://www.ransomware.live/id/Sy4uLiBDLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
