@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T10:53:07.313Z",
+  "lastUpdated": "2026-12-10T05:35:33.766Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,16 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : W... W... H...",
+      "link": "https://www.ransomware.live/id/Vy4uLiBXLi4uIEguLi5AU2lsZW50UmFuc29tR3JvdXA",
+      "pubDate": "Wed, 09 Dec 2026 22:58:17 +0000",
+      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Incransom has just published a new victim : laralawfirm.com",
       "link": "https://www.ransomware.live/id/bGFyYWxhd2Zpcm0uY29tQGluY3JhbnNvbQ",
       "pubDate": "Wed, 09 Dec 2026 08:39:44 +0000",
@@ -389,66 +399,6 @@
       "link": "https://www.ransomware.live/id/cGFsb2FsdG91LmVkdUBpbmNyYW5zb20",
       "pubDate": "Mon, 07 Dec 2026 15:42:04 +0000",
       "summary": "Palo Alto University is a private, non-profit university located in Palo Alto, California, with two campus locations in Palo Alto and Mountain View in the heart of the San Francisco Bay Area. Founded in 1975 as the Pacific Graduate School of Psychology, the institution was re-incorporated as Palo Al...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : nycers.org",
-      "link": "https://www.ransomware.live/id/bnljZXJzLm9yZ0BpbmNyYW5zb20",
-      "pubDate": "Sun, 06 Dec 2026 22:39:39 +0000",
-      "summary": "Nycers.org is the official website of the New York City Employees' Retirement System (NYCERS).\r\nIt is a public pension fund, established in 1920, that manages retirement savings and benefit payments for more than 430,000 current and former New York City municipal employees (including transit workers...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Spain",
-      "link": "https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ",
-      "pubDate": "Sun, 06 Dec 2026 21:03:14 +0000",
-      "summary": "Data that is not linked or affiliated with any company, organization, or entity....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Unknown - Belgium",
-      "link": "https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl",
-      "pubDate": "Sun, 06 Dec 2026 21:02:54 +0000",
-      "summary": "Data that is not linked or affiliated with any company, organization, or entity....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : L",
-      "link": "https://www.ransomware.live/id/TEBpbmNyYW5zb20",
-      "pubDate": "Sun, 06 Dec 2026 12:31:34 +0000",
-      "summary": "Vanaire specializes in designing, manufacturing, and installing air pollution control solutions, including fume scrubbers and ventilation equipment. Their products cater to various industries such as chemical manufacturing, pharmaceuticals, food processing, and municipal wastewater treatment. The co...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : UNKNOWN - United States",
-      "link": "https://www.ransomware.live/id/VU5LTk9XTiAtIFVuaXRlZCBTdGF0ZXNAVmV4eSBSYW5zb213YXJl",
-      "pubDate": "Sat, 05 Dec 2026 16:56:20 +0000",
-      "summary": "No description....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : L... G...",
-      "link": "https://www.ransomware.live/id/TC4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw",
-      "pubDate": "Fri, 04 Dec 2026 21:30:22 +0000",
-      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
