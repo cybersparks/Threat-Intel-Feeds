@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:50:21.267Z",
+  "lastUpdated": "2026-12-12T14:29:54.937Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : Hunton Andrews Kurth",
+      "link": "https://www.ransomware.live/id/SHVudG9uIEFuZHJld3MgS3VydGhAU2lsZW50UmFuc29tR3JvdXA",
+      "pubDate": "Sat, 12 Dec 2026 08:00:22 +0000",
+      "summary": "Hunton Andrews Kurth LLP is a global law firm with a legacy of 125 years, known for its collaborative …...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : Trucordia",
       "link": "https://www.ransomware.live/id/VHJ1Y29yZGlhQGluY3JhbnNvbQ",
