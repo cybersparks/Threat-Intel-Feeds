@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-12T14:29:54.937Z",
+  "lastUpdated": "2026-12-13T05:53:25.582Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
+    {
+      "title": "Fnatic - 269,727 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/Fnatic",
+      "pubDate": "Sat, 12 Dec 2026 15:59:56 Z",
+      "summary": "In December 2026, the esports organisation Fnatic suffered a data breach that exposed 270k unique email addresses. The compromised data also included ...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "269,727 ",
+        "269,727"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
     {
       "title": "BreachForums (breached.st) - 330,428 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt",
@@ -248,22 +261,29 @@
       ],
       "isBreach": true,
       "isRansomware": false
-    },
-    {
-      "title": "CyrusOne - 373,460 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/CyrusOne",
-      "pubDate": "Wed, 07 Oct 2026 23:19:16 Z",
-      "summary": "In August 2026, data centre operator CyrusOne was the target of a ShinyHunters \"pay or leak\" extortion attempt. The group subsequently published data ...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "373,460 ",
-        "373,460"
-      ],
-      "isBreach": true,
-      "isRansomware": false
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Everest has just published a new victim : Everest Leak: 11 Companies, 5.6+ TB",
+      "link": "https://www.ransomware.live/id/RXZlcmVzdCBMZWFrOiAxMSBDb21wYW5pZXMsIDUuNisgVEJAZXZlcmVzdA",
+      "pubDate": "Sun, 13 Dec 2026 03:41:53 +0000",
+      "summary": "[AI generated] N/A\n\nThis appears to be a reference to a data leak event (attributed to the \"Everest\" ransomware/extortion group, which claims to have leaked data from 11 companies totaling over 5.6 TB) rather than the name of an actual operating company. I don't have verifiable details identifying a...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Azur has just published a new victim : State of Alberta (Canada)",
+      "link": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy",
+      "pubDate": "Sat, 12 Dec 2026 17:01:28 +0000",
+      "summary": "Status: waiting | Data size: 523GB\nState of Alberta\nOur Twitter : https://x.com/azur1337\n- Wildfire data (FIRE_PROD): fires, incidents, operations, weather\n- HR & Finance (PII): employees, earnings, invoices\n- Azure Storage: 26 accounts, 415 GB\n- Aviation: aircraft, contracts, vendors\n- Databases: O...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Silentransomgroup has just published a new victim : Hunton Andrews Kurth",
       "link": "https://www.ransomware.live/id/SHVudG9uIEFuZHJld3MgS3VydGhAU2lsZW50UmFuc29tR3JvdXA",
@@ -299,16 +319,6 @@
       "link": "https://www.ransomware.live/id/U0cgQ29uc3VsdGFudHNAVmV4eSBSYW5zb213YXJl",
       "pubDate": "Thu, 10 Dec 2026 09:10:22 +0000",
       "summary": "Multidisciplinary consultancy providing architecture, sustainable design, engineering-related consultancy, project management, development advisory and construction management services. The company serves clients across Singapore and Southeast Asia....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : W... W... H...",
-      "link": "https://www.ransomware.live/id/Vy4uLiBXLi4uIEguLi5AU2lsZW50UmFuc29tR3JvdXA",
-      "pubDate": "Wed, 09 Dec 2026 22:58:17 +0000",
-      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
