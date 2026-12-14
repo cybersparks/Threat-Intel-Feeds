@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T05:53:25.582Z",
+  "lastUpdated": "2026-12-14T01:41:17.680Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,10 +265,10 @@
   ],
   "ransomware": [
     {
-      "title": "🏴‍☠️ Everest has just published a new victim : Everest Leak: 11 Companies, 5.6+ TB",
-      "link": "https://www.ransomware.live/id/RXZlcmVzdCBMZWFrOiAxMSBDb21wYW5pZXMsIDUuNisgVEJAZXZlcmVzdA",
-      "pubDate": "Sun, 13 Dec 2026 03:41:53 +0000",
-      "summary": "[AI generated] N/A\n\nThis appears to be a reference to a data leak event (attributed to the \"Everest\" ransomware/extortion group, which claims to have leaked data from 11 companies totaling over 5.6 TB) rather than the name of an actual operating company. I don't have verifiable details identifying a...",
+      "title": "🏴‍☠️ Incransom has just published a new victim : MECA Therapies",
+      "link": "https://www.ransomware.live/id/TUVDQSBUaGVyYXBpZXNAaW5jcmFuc29t",
+      "pubDate": "Sun, 13 Dec 2026 19:39:22 +0000",
+      "summary": "MECA Therapies is a New Mexico-based provider specializing in maternal health, childhood development services, early intervention, and outpatient therapy. They offer a range of free services including pediatric therapy for infants and toddlers, home visiting programs, and maternal health support for...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
@@ -309,16 +309,6 @@
       "link": "https://www.ransomware.live/id/Tk1DViBCdXNpbmVzc0BpbmNyYW5zb20",
       "pubDate": "Fri, 11 Dec 2026 01:11:31 +0000",
       "summary": "NMCV Business (nmcvbusiness.com) is an American consulting firm specializing in medical billing and medical practice management....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : SG Consultants",
-      "link": "https://www.ransomware.live/id/U0cgQ29uc3VsdGFudHNAVmV4eSBSYW5zb213YXJl",
-      "pubDate": "Thu, 10 Dec 2026 09:10:22 +0000",
-      "summary": "Multidisciplinary consultancy providing architecture, sustainable design, engineering-related consultancy, project management, development advisory and construction management services. The company serves clients across Singapore and Southeast Asia....",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
