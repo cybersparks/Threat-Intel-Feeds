@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T22:12:47.407Z",
+  "lastUpdated": "2026-12-15T19:15:59.297Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,16 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Town of East Greenwich",
+      "link": "https://www.ransomware.live/id/VG93biBvZiBFYXN0IEdyZWVud2ljaEBpbmNyYW5zb20",
+      "pubDate": "Tue, 15 Dec 2026 17:09:42 +0000",
+      "summary": "The East Greenwich,  Rhode Island, offering access to town government info, online payments, permits, and community services....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Incransom has just published a new victim : MECA Therapies",
       "link": "https://www.ransomware.live/id/TUVDQSBUaGVyYXBpZXNAaW5jcmFuc29t",
       "pubDate": "Sun, 13 Dec 2026 19:39:22 +0000",
@@ -289,26 +299,6 @@
       "link": "https://www.ransomware.live/id/SHVudG9uIEFuZHJld3MgS3VydGhAU2lsZW50UmFuc29tR3JvdXA",
       "pubDate": "Sat, 12 Dec 2026 08:00:22 +0000",
       "summary": "Hunton Andrews Kurth LLP is a global law firm with a legacy of 125 years, known for its collaborative …...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Trucordia",
-      "link": "https://www.ransomware.live/id/VHJ1Y29yZGlhQGluY3JhbnNvbQ",
-      "pubDate": "Fri, 11 Dec 2026 01:11:51 +0000",
-      "summary": "Trucordia is one of the largest insurance brokers in the United States, providing insurance and risk management services to businesses and individuals....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : NMCV Business",
-      "link": "https://www.ransomware.live/id/Tk1DViBCdXNpbmVzc0BpbmNyYW5zb20",
-      "pubDate": "Fri, 11 Dec 2026 01:11:31 +0000",
-      "summary": "NMCV Business (nmcvbusiness.com) is an American consulting firm specializing in medical billing and medical practice management....",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
