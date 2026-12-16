@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T19:15:59.297Z",
+  "lastUpdated": "2026-12-16T09:09:26.968Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,176 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Tempest has just published a new victim : LUNDBECK (H. LUNDBECK A/S)",
+      "link": "https://www.ransomware.live/id/TFVOREJFQ0sgKEguIExVTkRCRUNLIEEvUylAVGVtcGVzdA",
+      "pubDate": "Wed, 16 Dec 2026 07:18:39 +0000",
+      "summary": "TMPST-011. A pharmaceutical house's backup estate held — databases, credentials, and disk images. Azure Storage export from a Danish CNS-pharma house: 647 files including 620 SQL Server BACPAC backups that collapse to 23 unique logical databases behind drug-brand sites (Cipralex, Ebixa, Brintellix, ...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : MAYO CLINIC (ROCHESTER)",
+      "link": "https://www.ransomware.live/id/TUFZTyBDTElOSUMgKFJPQ0hFU1RFUilAVGVtcGVzdA",
+      "pubDate": "Wed, 16 Dec 2026 07:17:57 +0000",
+      "summary": "TMPST-010. A blood-donor registry held — 27 years of donation history. Current export of Mayo Clinic Rochester's blood-donor management system: 97,019 donor profiles (~96,623 distinct persons) with full names, birth dates, sex, street addresses (81,056 Minnesota), phones, personal emails, blood type...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : VAKILSEARCH",
+      "link": "https://www.ransomware.live/id/VkFLSUxTRUFSQ0hAVGVtcGVzdA",
+      "pubDate": "Wed, 16 Dec 2026 07:17:15 +0000",
+      "summary": "TMPST-009. Legal-service purchase intent held — who consulted which lawyer, and when. RazorPay payment export: payer emails, unmasked contacts, 62,072 UPI VPAs, service descriptors (Talk to Lawyer ×70,177), company names, director/partner names, and employee IDs. INR 43,830,400 captured. No full car...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : SPORTS BIKE SHOP",
+      "link": "https://www.ransomware.live/id/U1BPUlRTIEJJS0UgU0hPUEBUZW1wZXN0",
+      "pubDate": "Wed, 16 Dec 2026 07:16:32 +0000",
+      "summary": "TMPST-008. Order index held — customer emails mapped to order IDs. Production, dev, and gamma Algolia exports. Production hit exactly the 300,000-object export cap — a lower bound, not the true count. Includes 21,962 eBay marketplace orders flowing through their search index. Dev/gamma environments ...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : HAPPENSTANCE + UNLIMITED EDUCATION",
+      "link": "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0",
+      "pubDate": "Wed, 16 Dec 2026 07:15:49 +0000",
+      "summary": "TMPST-007. Indian payment histories held — UPI addresses and unmasked contacts. Two RazorPay tenants: payer emails, raw phone/contact values (zero masked at rest), 97,722 unique UPI VPAs, amounts, statuses, refunds, failure reasons, and order IDs. INR 121,070,708 captured across 105,390 payments. No...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : ONTHEHUB / KIVUTO",
+      "link": "https://www.ransomware.live/id/T05USEVIVUIgLyBLSVZVVE9AVGVtcGVzdA",
+      "pubDate": "Wed, 16 Dec 2026 07:15:06 +0000",
+      "summary": "TMPST-006. Student contact database held — 688,518 .edu addresses and purchase lists. A 1.05 GB Omnisend export: names, emails, phones, student tags, institution and account metadata, per-person education-software purchase lists, and IBM SPSS trial registrations. Heavily academic — 688,518 .edu rows...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : ONE.STORE / MORPHEUSONE",
+      "link": "https://www.ransomware.live/id/T05FLlNUT1JFIC8gTU9SUEhFVVNPTkVAVGVtcGVzdA",
+      "pubDate": "Wed, 16 Dec 2026 07:14:22 +0000",
+      "summary": "TMPST-005. Merchant onboarding, applicant resumes, and submitter IPs held. Twenty-four JotForm forms: merchant signup surveys, SMS-access attestations (TCPA), internal employee surveys, and job-applicant submissions with uploaded resumes — plus 15,911 unique submitter IPs. One GitHub personal access...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : IPHOST.GR",
+      "link": "https://www.ransomware.live/id/SVBIT1NULkdSQFRlbXBlc3Q",
+      "pubDate": "Wed, 16 Dec 2026 07:13:39 +0000",
+      "summary": "TMPST-004. Greek hosting provider's subscriber list held — emails, domains, and coupon codes. Three reconciled Moosend exports of their full subscriber database: emails, list membership, subscription status and history from 2023 to 2026, business-domain mapping for 1,249 unique domains, and 39 redee...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : FREELANCE.NL",
+      "link": "https://www.ransomware.live/id/RlJFRUxBTkNFLk5MQFRlbXBlc3Q",
+      "pubDate": "Wed, 16 Dec 2026 07:12:54 +0000",
+      "summary": "TMPST-003. Dutch freelance marketplace CRM held — 254k contacts and the full sales pipeline. Live-state HubSpot export from their EU portal: names, emails, 208,906 cleartext phone values, addresses, job titles, deal counts, and lifecycle stages for 253,771 unique contacts across 168,664 companies. I...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : CYNTEXA / ALL SPECIALTY UNDERWRITING",
+      "link": "https://www.ransomware.live/id/Q1lOVEVYQSAvIEFMTCBTUEVDSUFMVFkgVU5ERVJXUklUSU5HQFRlbXBlc3Q",
+      "pubDate": "Wed, 16 Dec 2026 07:12:09 +0000",
+      "summary": "TMPST-002. Crop-insurance underwriting file held — policyholders, invoices, and field coordinates. Complete Azure Blob document store from a Belgian/Dutch crop-insurance platform. Named policyholders and agricultural businesses joined to enterprise numbers, addresses, policies, insured amounts, prem...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : BIONIQ HEALTH",
+      "link": "https://www.ransomware.live/id/QklPTklRIEhFQUxUSEBUZW1wZXN0",
+      "pubDate": "Wed, 16 Dec 2026 07:11:26 +0000",
+      "summary": "TMPST-001. Bioniq Health breached — 252,347 customers held. Twenty-nine AWS S3 buckets exfiltrated from their CDN estate. The payload: four Shopify customer exports staged as test fixtures on a public bucket — names, emails, 46,677 cleartext phone numbers, street addresses for 25,469 households, spe...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : MEDXJORDAN",
+      "link": "https://www.ransomware.live/id/TUVEWEpPUkRBTkBTYW5ndWlz",
+      "pubDate": "Wed, 16 Dec 2026 00:00:03 +0000",
+      "summary": "CASE-04. We hold the complete database and admin sessions of Medxjordan. This includes 118,479 records, 7,955 admin hashes, and 958 live admin tokens. The archive will be sold on Dec 22. Sector: Healthcare / E-commerce. Records: 118,479. Ransom ask: $75,000 (XMR). Status: open. Claimed data: patient...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : PINTU FINTECH",
+      "link": "https://www.ransomware.live/id/UElOVFUgRklOVEVDSEBTYW5ndWlz",
+      "pubDate": "Tue, 15 Dec 2026 23:59:08 +0000",
+      "summary": "CASE-03. We hold the complete KYC and operational databases of Pintu. This includes 620,000 records, 25,404 KYC reviews, and the quorum override ticket OPS-1636. The archive will be sold on Dec 22. Sector: Fintech / Crypto. Records: 620,000. Ransom ask: $300,000 (XMR). Status: open. Claimed data: op...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : BSH BAHRAIN HOSPITAL",
+      "link": "https://www.ransomware.live/id/QlNIIEJBSFJBSU4gSE9TUElUQUxAU2FuZ3Vpcw",
+      "pubDate": "Tue, 15 Dec 2026 23:58:31 +0000",
+      "summary": "CASE-02. We hold the complete patient database of Bahrain Specialist Hospital. This includes 21,642 patient files, 13,694 CPR/National IDs, and 424 royal/high-profile records. The archive will be sold on Dec 22. Sector: Healthcare / Royalty. Records: 21,642. Ransom ask: $150,000 (XMR). Status: open....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : BIOLAB / PAYFORT",
+      "link": "https://www.ransomware.live/id/QklPTEFCIC8gUEFZRk9SVEBTYW5ndWlz",
+      "pubDate": "Tue, 15 Dec 2026 23:57:55 +0000",
+      "summary": "CASE-01. We hold the complete production databases of Biolab and PayFort. This includes 179,124 diagnosed patient files and 89,918 full cardholder records. The archive will be sold to the highest bidder on Dec 22. Sector: Healthcare + Finance. Records: 358,029. Ransom ask: $250,000 (XMR). Status: op...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : pmp inc",
+      "link": "https://www.ransomware.live/id/cG1wIGluY0BpbmNyYW5zb20",
+      "pubDate": "Tue, 15 Dec 2026 23:37:51 +0000",
+      "summary": "PMP backup = full production copy: 133,822 files, 10,553 folders. Databases: QuickBooks ledger (23 GB, ~60 backups), VMS HOA system (5.1 GB, incl. 1,259 ACH files + lockbox/bank data), MailArchiver email (5.5 GB), client docs (36 GB). Content: 79 personnel files + payroll, 187 W-9s, 453 1099s, 288 t...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Avionics Test & Analysis Corporation",
+      "link": "https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ",
+      "pubDate": "Tue, 15 Dec 2026 22:45:46 +0000",
+      "summary": "Development of the F-35 and F-16 aircraft, government contracts, and other related matters, including the source code for their software....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Incransom has just published a new victim : Town of East Greenwich",
       "link": "https://www.ransomware.live/id/VG93biBvZiBFYXN0IEdyZWVud2ljaEBpbmNyYW5zb20",
       "pubDate": "Tue, 15 Dec 2026 17:09:42 +0000",
@@ -289,16 +459,6 @@
       "link": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy",
       "pubDate": "Sat, 12 Dec 2026 17:01:28 +0000",
       "summary": "Status: waiting | Data size: 523GB\nState of Alberta\nOur Twitter : https://x.com/azur1337\n- Wildfire data (FIRE_PROD): fires, incidents, operations, weather\n- HR & Finance (PII): employees, earnings, invoices\n- Azure Storage: 26 accounts, 415 GB\n- Aviation: aircraft, contracts, vendors\n- Databases: O...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : Hunton Andrews Kurth",
-      "link": "https://www.ransomware.live/id/SHVudG9uIEFuZHJld3MgS3VydGhAU2lsZW50UmFuc29tR3JvdXA",
-      "pubDate": "Sat, 12 Dec 2026 08:00:22 +0000",
-      "summary": "Hunton Andrews Kurth LLP is a global law firm with a legacy of 125 years, known for its collaborative …...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
