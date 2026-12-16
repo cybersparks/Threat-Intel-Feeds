@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T09:09:26.968Z",
+  "lastUpdated": "2026-12-16T19:50:37.823Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,86 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Incransom has just published a new victim : R&F Property Australia",
+      "link": "https://www.ransomware.live/id/UiZGIFByb3BlcnR5IEF1c3RyYWxpYUBpbmNyYW5zb20",
+      "pubDate": "Wed, 16 Dec 2026 18:23:23 +0000",
+      "summary": "R&F Property Australia is an international developer of residential and commercial real estate operating in the Australian market.\r\nWe are in possession of over 40GB of company data, which will be published soon....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : fieldsinsuranceagency.com",
+      "link": "https://www.ransomware.live/id/ZmllbGRzaW5zdXJhbmNlYWdlbmN5LmNvbUBpbmNyYW5zb20",
+      "pubDate": "Wed, 16 Dec 2026 14:41:26 +0000",
+      "summary": "50gb 100k file...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : GARGASH GROUP",
+      "link": "https://www.ransomware.live/id/R0FSR0FTSCBHUk9VUEBTYW5ndWlz",
+      "pubDate": "Wed, 16 Dec 2026 13:59:10 +0000",
+      "summary": "CASE-10. We hold the Gargash Group Supabase database. 204 resumes, 20 call recordings, 13 call logs, 14 jobs with salary bands, and a leaked service_role JWT giving full admin on Postgres, Storage and Auth. The archive will be sold on Dec 26. Sector: Automotive / HR. Records: 224. Ransom ask: $150,0...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : AL SHIRAWI GROUP",
+      "link": "https://www.ransomware.live/id/QUwgU0hJUkFXSSBHUk9VUEBTYW5ndWlz",
+      "pubDate": "Wed, 16 Dec 2026 13:58:32 +0000",
+      "summary": "CASE-09. We hold the Al Shirawi Group project and helpdesk databases. 148 employees (39 use default password 123456), 2,813 projects, 20,726 tasks, 73,448 timesheets and 538 helpdesk tickets. The archive will be sold on Dec 26. Sector: Projects / IT. Records: 76,526. Ransom ask: $150,000 (XMR). Stat...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : ALI & SONS HOLDING",
+      "link": "https://www.ransomware.live/id/QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM",
+      "pubDate": "Wed, 16 Dec 2026 13:57:55 +0000",
+      "summary": "CASE-08. We hold the Ali & Sons employee and HR system. 9,157 active employees (3,598 emails, 1,365 mobiles, 418 leadership titles), an Administrator JWT (zaheer.hussain@ali-sons.com / defaultPassword), chairman/MD tokens, and 57 reward invoices. The archive will be sold on Dec 26. Sector: Diversifi...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : RAWABI HOLDING",
+      "link": "https://www.ransomware.live/id/UkFXQUJJIEhPTERJTkdAU2FuZ3Vpcw",
+      "pubDate": "Wed, 16 Dec 2026 13:57:17 +0000",
+      "summary": "CASE-07. We hold the Rawabi Holding supplier portal database. 140,490 invoice/application rows, 1,456 supplier applicants and 2,146 supplier document URLs, including tax certificates and trade licences. The archive will be sold on Dec 26. Sector: Industrial / Energy. Records: 143,092. Ransom ask: $3...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : CHALHOUB GROUP",
+      "link": "https://www.ransomware.live/id/Q0hBTEhPVUIgR1JPVVBAU2FuZ3Vpcw",
+      "pubDate": "Wed, 16 Dec 2026 13:56:41 +0000",
+      "summary": "CASE-06. We hold the Chalhoub Group onboarding databases. 16,112 rows with names, emails, phones and countries; 1,827 named onboarding users across 8 countries; 5 CMS admin credentials (1 cracked) and a live admin session. The archive will be sold on Dec 26. Sector: Luxury Retail. Records: 17,939. R...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : EYEWA RECRUITMENT",
+      "link": "https://www.ransomware.live/id/RVlFV0EgUkVDUlVJVE1FTlRAU2FuZ3Vpcw",
+      "pubDate": "Wed, 16 Dec 2026 13:56:03 +0000",
+      "summary": "CASE-05. We hold the full Eyewa hiring database. 66,270 candidates, 70,941 applications and 88,069 resumes, plus 22 internal recruiter mailboxes and 64 open roles. The archive will be sold to the highest bidder on Dec 26. Sector: Recruiting / HR. Records: 225,280. Ransom ask: $250,000 (XMR). Status:...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Tempest has just published a new victim : LUNDBECK (H. LUNDBECK A/S)",
       "link": "https://www.ransomware.live/id/TFVOREJFQ0sgKEguIExVTkRCRUNLIEEvUylAVGVtcGVzdA",
       "pubDate": "Wed, 16 Dec 2026 07:18:39 +0000",
@@ -439,26 +519,6 @@
       "link": "https://www.ransomware.live/id/VG93biBvZiBFYXN0IEdyZWVud2ljaEBpbmNyYW5zb20",
       "pubDate": "Tue, 15 Dec 2026 17:09:42 +0000",
       "summary": "The East Greenwich,  Rhode Island, offering access to town government info, online payments, permits, and community services....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : MECA Therapies",
-      "link": "https://www.ransomware.live/id/TUVDQSBUaGVyYXBpZXNAaW5jcmFuc29t",
-      "pubDate": "Sun, 13 Dec 2026 19:39:22 +0000",
-      "summary": "MECA Therapies is a New Mexico-based provider specializing in maternal health, childhood development services, early intervention, and outpatient therapy. They offer a range of free services including pediatric therapy for infants and toddlers, home visiting programs, and maternal health support for...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Azur has just published a new victim : State of Alberta (Canada)",
-      "link": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy",
-      "pubDate": "Sat, 12 Dec 2026 17:01:28 +0000",
-      "summary": "Status: waiting | Data size: 523GB\nState of Alberta\nOur Twitter : https://x.com/azur1337\n- Wildfire data (FIRE_PROD): fires, incidents, operations, weather\n- HR & Finance (PII): employees, earnings, invoices\n- Azure Storage: 26 accounts, 415 GB\n- Aviation: aircraft, contracts, vendors\n- Databases: O...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
