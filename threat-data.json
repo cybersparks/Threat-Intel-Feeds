@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T19:50:37.823Z",
+  "lastUpdated": "2026-12-17T01:21:17.447Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -509,16 +509,6 @@
       "link": "https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ",
       "pubDate": "Tue, 15 Dec 2026 22:45:46 +0000",
       "summary": "Development of the F-35 and F-16 aircraft, government contracts, and other related matters, including the source code for their software....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Town of East Greenwich",
-      "link": "https://www.ransomware.live/id/VG93biBvZiBFYXN0IEdyZWVud2ljaEBpbmNyYW5zb20",
-      "pubDate": "Tue, 15 Dec 2026 17:09:42 +0000",
-      "summary": "The East Greenwich,  Rhode Island, offering access to town government info, online payments, permits, and community services....",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
