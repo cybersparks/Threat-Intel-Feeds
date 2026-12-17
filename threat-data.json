@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T11:31:54.455Z",
+  "lastUpdated": "2026-12-17T19:37:59.433Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -279,56 +279,6 @@
       "link": "https://www.ransomware.live/id/UiZGIFByb3BlcnR5IEF1c3RyYWxpYUBpbmNyYW5zb20",
       "pubDate": "Wed, 16 Dec 2026 18:23:23 +0000",
       "summary": "R&F Property Australia is an international developer of residential and commercial real estate operating in the Australian market.\r\nWe are in possession of over 40GB of company data, which will be published soon....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : fieldsinsuranceagency.com",
-      "link": "https://www.ransomware.live/id/ZmllbGRzaW5zdXJhbmNlYWdlbmN5LmNvbUBpbmNyYW5zb20",
-      "pubDate": "Wed, 16 Dec 2026 14:41:26 +0000",
-      "summary": "50gb 100k file...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Sanguis has just published a new victim : GARGASH GROUP",
-      "link": "https://www.ransomware.live/id/R0FSR0FTSCBHUk9VUEBTYW5ndWlz",
-      "pubDate": "Wed, 16 Dec 2026 13:59:10 +0000",
-      "summary": "CASE-10. We hold the Gargash Group Supabase database. 204 resumes, 20 call recordings, 13 call logs, 14 jobs with salary bands, and a leaked service_role JWT giving full admin on Postgres, Storage and Auth. The archive will be sold on Dec 26. Sector: Automotive / HR. Records: 224. Ransom ask: $150,0...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Sanguis has just published a new victim : AL SHIRAWI GROUP",
-      "link": "https://www.ransomware.live/id/QUwgU0hJUkFXSSBHUk9VUEBTYW5ndWlz",
-      "pubDate": "Wed, 16 Dec 2026 13:58:32 +0000",
-      "summary": "CASE-09. We hold the Al Shirawi Group project and helpdesk databases. 148 employees (39 use default password 123456), 2,813 projects, 20,726 tasks, 73,448 timesheets and 538 helpdesk tickets. The archive will be sold on Dec 26. Sector: Projects / IT. Records: 76,526. Ransom ask: $150,000 (XMR). Stat...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Sanguis has just published a new victim : ALI & SONS HOLDING",
-      "link": "https://www.ransomware.live/id/QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM",
-      "pubDate": "Wed, 16 Dec 2026 13:57:55 +0000",
-      "summary": "CASE-08. We hold the Ali & Sons employee and HR system. 9,157 active employees (3,598 emails, 1,365 mobiles, 418 leadership titles), an Administrator JWT (zaheer.hussain@ali-sons.com / defaultPassword), chairman/MD tokens, and 57 reward invoices. The archive will be sold on Dec 26. Sector: Diversifi...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Sanguis has just published a new victim : RAWABI HOLDING",
-      "link": "https://www.ransomware.live/id/UkFXQUJJIEhPTERJTkdAU2FuZ3Vpcw",
-      "pubDate": "Wed, 16 Dec 2026 13:57:17 +0000",
-      "summary": "CASE-07. We hold the Rawabi Holding supplier portal database. 140,490 invoice/application rows, 1,456 supplier applicants and 2,146 supplier document URLs, including tax certificates and trade licences. The archive will be sold on Dec 26. Sector: Industrial / Energy. Records: 143,092. Ransom ask: $3...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
