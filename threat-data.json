@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T19:37:10.911Z",
+  "lastUpdated": "2026-12-18T23:29:20.636Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Tempest has just published a new victim : MERCURY DRUG CORPORATION",
+      "link": "https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q",
+      "pubDate": "Fri, 18 Dec 2026 22:04:28 +0000",
+      "summary": "TMPST-012. Philippine pharmacy giant's workforce dossier held — 14.7k employees, government IDs, and payroll. Complete export of the ePortal employee database of the Philippines' dominant drugstore chain: 14,675 fully-populated HR records with legal names, home addresses, birth dates, civil status, ...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : issep.be",
       "link": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
