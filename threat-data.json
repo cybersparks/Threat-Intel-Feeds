@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T23:28:42.688Z",
+  "lastUpdated": "2026-12-18T04:55:07.973Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -278,7 +278,7 @@
       "title": "🏴‍☠️ Incransom has just published a new victim : R&F Property Australia",
       "link": "https://www.ransomware.live/id/UiZGIFByb3BlcnR5IEF1c3RyYWxpYUBpbmNyYW5zb20",
       "pubDate": "Wed, 16 Dec 2026 18:23:23 +0000",
-      "summary": "R&F Property Australia is an international developer of residential and commercial real estate operating in the Australian market.\r\nWe are in possession of over 40GB of company data, which will be published soon....",
+      "summary": "R&F Property Australia is an international developer of residential and commercial real estate operating in the Australian market.\nWe are in possession of over 40GB of company data, which will be published soon....",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
