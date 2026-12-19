@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T19:02:15.727Z",
+  "lastUpdated": "2026-12-19T22:53:53.512Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,36 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : MEDXJORDAN +10% sample",
+      "link": "https://www.ransomware.live/id/TUVEWEpPUkRBTiArMTAlIHNhbXBsZUBTYW5ndWlz",
+      "pubDate": "Sat, 19 Dec 2026 21:29:39 +0000",
+      "summary": "CASE-04. We hold the complete database and live admin sessions of Medxjordan. This includes 118,479 records, 7,955 admin hashes, and 958 live admin tokens. The archive will be sold to the highest bidder on Dec 22. Sector: Healthcare. Records: 118,479. Ransom ask: $75,000 (XMR). Status: open. Claimed...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : BSH BAHRAIN HOSPITAL +10% sample",
+      "link": "https://www.ransomware.live/id/QlNIIEJBSFJBSU4gSE9TUElUQUwgKzEwJSBzYW1wbGVAU2FuZ3Vpcw",
+      "pubDate": "Sat, 19 Dec 2026 21:29:00 +0000",
+      "summary": "CASE-02. We hold the complete patient database of Bahrain Specialist Hospital. This includes 21,642 patient files, 13,694 CPR/National IDs, and 424 royal/high-profile records. The archive will be sold to the highest bidder on Dec 22. Sector: Healthcare / Royalty. Records: 21,642. Ransom ask: $150,00...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : BIOLAB / PAYFORT +10% sample",
+      "link": "https://www.ransomware.live/id/QklPTEFCIC8gUEFZRk9SVCArMTAlIHNhbXBsZUBTYW5ndWlz",
+      "pubDate": "Sat, 19 Dec 2026 21:28:23 +0000",
+      "summary": "CASE-01. We hold the complete production databases of Biolab (MySQL) and PayFort (Oracle). This includes 179,124 diagnosed patients and 89,918 full cardholder records. The archive will be sold to the highest bidder on Dec 22. Sector: Healthcare + Finance. Records: 358,029. Ransom ask: $250,000 (XMR)...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Tempest has just published a new victim : MERCURY DRUG CORPORATION",
       "link": "https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q",
       "pubDate": "Fri, 18 Dec 2026 22:04:28 +0000",
@@ -299,16 +329,6 @@
       "link": "https://www.ransomware.live/id/V2VpbmJlcmcgV2hlZWxlciBIdWRnaW5zIEd1bm4gJiBEaWFsQFNpbGVudFJhbnNvbUdyb3Vw",
       "pubDate": "Thu, 17 Dec 2026 09:40:21 +0000",
       "summary": "Weinberg, Wheeler, Hudgins, Gunn & Dial, LLC is a national litigation firm specializing in constructio…...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : R&F Property Australia",
-      "link": "https://www.ransomware.live/id/UiZGIFByb3BlcnR5IEF1c3RyYWxpYUBpbmNyYW5zb20",
-      "pubDate": "Wed, 16 Dec 2026 18:23:23 +0000",
-      "summary": "R&F Property Australia is an international developer of residential and commercial real estate operating in the Australian market.\nWe are in possession of over 40GB of company data, which will be published soon....",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
