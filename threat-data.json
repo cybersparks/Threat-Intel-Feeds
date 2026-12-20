@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-20T04:37:10.151Z",
+  "lastUpdated": "2026-12-20T10:41:05.454Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
+    {
+      "title": "Nestlé - 1,048,287 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/Nestle",
+      "pubDate": "Sun, 20 Dec 2026 07:18:08 Z",
+      "summary": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé. The extortion group The Cabal subsequently published a c...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "1,048,287 ",
+        "1,048,287"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
     {
       "title": "Fnatic - 269,727 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/Fnatic",
@@ -248,22 +261,19 @@
       ],
       "isBreach": true,
       "isRansomware": false
-    },
-    {
-      "title": "Neogen - 435,963 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/Neogen",
-      "pubDate": "Fri, 09 Oct 2026 07:06:25 Z",
-      "summary": "In August 2026, the food and animal safety organisation Neogen was the target of a ShinyHunters \"pay or leak\" extortion attempt. The group later publi...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "435,963 ",
-        "435,963"
-      ],
-      "isBreach": true,
-      "isRansomware": false
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : scigage",
+      "link": "https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20",
+      "pubDate": "Sun, 20 Dec 2026 07:15:12 +0000",
+      "summary": "100GB (including: drawings/diagrams from individual clients, contracts and etc)\n\nhttps://www.scigage.com/ \nStandard Components, LLC, a privately owned business, specializes in the design, build, and certification of Aerospace, Defense and Automotive Checking Fixtures, Holding Fixtures, Transport Fix...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Sanguis has just published a new victim : ISCKSA",
       "link": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM",
@@ -279,36 +289,6 @@
       "link": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw",
       "pubDate": "Sat, 19 Dec 2026 23:31:10 +0000",
       "summary": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fleet, with the domain Administrator bind and the SMTP credentials alongside it. The estate is down an...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Sanguis has just published a new victim : MEDXJORDAN +10% sample",
-      "link": "https://www.ransomware.live/id/TUVEWEpPUkRBTiArMTAlIHNhbXBsZUBTYW5ndWlz",
-      "pubDate": "Sat, 19 Dec 2026 21:29:39 +0000",
-      "summary": "CASE-04. We hold the complete database and live admin sessions of Medxjordan. This includes 118,479 records, 7,955 admin hashes, and 958 live admin tokens. The archive will be sold to the highest bidder on Dec 22. Sector: Healthcare. Records: 118,479. Ransom ask: $75,000 (XMR). Status: open. Claimed...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Sanguis has just published a new victim : BSH BAHRAIN HOSPITAL +10% sample",
-      "link": "https://www.ransomware.live/id/QlNIIEJBSFJBSU4gSE9TUElUQUwgKzEwJSBzYW1wbGVAU2FuZ3Vpcw",
-      "pubDate": "Sat, 19 Dec 2026 21:29:00 +0000",
-      "summary": "CASE-02. We hold the complete patient database of Bahrain Specialist Hospital. This includes 21,642 patient files, 13,694 CPR/National IDs, and 424 royal/high-profile records. The archive will be sold to the highest bidder on Dec 22. Sector: Healthcare / Royalty. Records: 21,642. Ransom ask: $150,00...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Sanguis has just published a new victim : BIOLAB / PAYFORT +10% sample",
-      "link": "https://www.ransomware.live/id/QklPTEFCIC8gUEFZRk9SVCArMTAlIHNhbXBsZUBTYW5ndWlz",
-      "pubDate": "Sat, 19 Dec 2026 21:28:23 +0000",
-      "summary": "CASE-01. We hold the complete production databases of Biolab (MySQL) and PayFort (Oracle). This includes 179,124 diagnosed patients and 89,918 full cardholder records. The archive will be sold to the highest bidder on Dec 22. Sector: Healthcare + Finance. Records: 358,029. Ransom ask: $250,000 (XMR)...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
