@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T22:53:53.512Z",
+  "lastUpdated": "2026-12-20T04:37:10.151Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,26 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : ISCKSA",
+      "link": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM",
+      "pubDate": "Sat, 19 Dec 2026 23:31:46 +0000",
+      "summary": "CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access produced a portal token, and the token opened every maintenance contract by IDOR. Sector: Contractin...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : NAZIH GROUP",
+      "link": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw",
+      "pubDate": "Sat, 19 Dec 2026 23:31:10 +0000",
+      "summary": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fleet, with the domain Administrator bind and the SMTP credentials alongside it. The estate is down an...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Sanguis has just published a new victim : MEDXJORDAN +10% sample",
       "link": "https://www.ransomware.live/id/TUVEWEpPUkRBTiArMTAlIHNhbXBsZUBTYW5ndWlz",
