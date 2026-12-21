@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T05:02:44.942Z",
+  "lastUpdated": "2026-12-21T19:44:33.811Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Ransomhouse has just published a new victim : Momentum Textiles & Wallcovering",
+      "link": "https://www.ransomware.live/id/TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U",
+      "pubDate": "Mon, 21 Dec 2026 12:44:35 +0000",
+      "summary": "Momentum Textiles & Wallcovering is the leading supplier of textiles and wallcoverings for the commercial interiors market, headquartered in Irvine, California. The company provides comprehensive design solutions across the hospitality, workplace, healthcare, and education sectors, with a strong foc...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : scigage",
       "link": "https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20",
