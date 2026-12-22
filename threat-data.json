@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T19:44:33.811Z",
+  "lastUpdated": "2026-12-22T02:01:17.184Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Seneca Insurance",
+      "link": "https://www.ransomware.live/id/U2VuZWNhIEluc3VyYW5jZUBpbmNyYW5zb20",
+      "pubDate": "Tue, 22 Dec 2026 01:10:33 +0000",
+      "summary": "Seneca Insurance Company, Inc. (сайт senecainsurance.com) - this is an American insurance company that specializes in commercial property and liability insurance for complex and non-standard business risks....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Ransomhouse has just published a new victim : Momentum Textiles & Wallcovering",
       "link": "https://www.ransomware.live/id/TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U",
