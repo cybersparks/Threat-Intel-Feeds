@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T12:31:01.147Z",
+  "lastUpdated": "2026-12-22T20:44:48.035Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,26 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : douglascounty-ne.gov",
+      "link": "https://www.ransomware.live/id/ZG91Z2xhc2NvdW50eS1uZS5nb3ZAaW5jcmFuc29t",
+      "pubDate": "Tue, 22 Dec 2026 15:11:06 +0000",
+      "summary": "The Douglas County Department of Corrections promotes public safety by effectively managing individuals in secure custody and Community Corrections by offering programs to prepare individuals to successfully return to society....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Premier Medical Laboratory, Inc",
+      "link": "https://www.ransomware.live/id/UHJlbWllciBNZWRpY2FsIExhYm9yYXRvcnksIEluY0BpbmNyYW5zb20",
+      "pubDate": "Tue, 22 Dec 2026 13:45:55 +0000",
+      "summary": "For over 25 years Premier Medical Laboratory has been providing a plethora of clinical laboratory services with quality and service at the forefront. With a long-standing history of accurate, efficient and reliable services being provided across the northeast Premier Medical Laboratory is your best ...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : L & Co PLT",
       "link": "https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20",
