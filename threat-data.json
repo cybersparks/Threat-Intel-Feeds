@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T02:01:17.184Z",
+  "lastUpdated": "2026-12-22T12:31:01.147Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,16 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Incransom has just published a new victim : L & Co PLT",
+      "link": "https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20",
+      "pubDate": "Tue, 22 Dec 2026 03:13:36 +0000",
+      "summary": "L & Co Plt.\n\nhttps://landco.my\n\nhttps://www.zoominfo.com/c/l--co-accountants/1318385249\n\nTotal leak: 230 GB, 367,387 Files\n\nThe leak includes: Audit documents and Audit Reports, KYC, Passport and ID information for customers,\nInformation on Shareholders and Beneficiaries, Clients' Financial and Conf...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Incransom has just published a new victim : Seneca Insurance",
       "link": "https://www.ransomware.live/id/U2VuZWNhIEluc3VyYW5jZUBpbmNyYW5zb20",
       "pubDate": "Tue, 22 Dec 2026 01:10:33 +0000",
@@ -339,16 +349,6 @@
       "link": "https://www.ransomware.live/id/a3JlaXNrcmFua2VuaGF1cy1ncmVpei5kZUBpbmNyYW5zb20",
       "pubDate": "Fri, 18 Dec 2026 06:38:47 +0000",
       "summary": "Wir, die MitarbeiterInnen der 2022 fusionierten kommunalen Krankenhäuser Greiz und Ronneburg sowie der Tochtergesellschaften sind stolz nach dem gemeinsam erarbeiteten Leitbild zu leben. Wir sehen uns als modernes und leistungsstarkes Gesundheitszentrum im stationären und ambulanten Bereich, auch üb...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : Weinberg Wheeler Hudgins Gunn & Dial",
-      "link": "https://www.ransomware.live/id/V2VpbmJlcmcgV2hlZWxlciBIdWRnaW5zIEd1bm4gJiBEaWFsQFNpbGVudFJhbnNvbUdyb3Vw",
-      "pubDate": "Thu, 17 Dec 2026 09:40:21 +0000",
-      "summary": "Weinberg, Wheeler, Hudgins, Gunn & Dial, LLC is a national litigation firm specializing in constructio…...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
