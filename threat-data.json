@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T20:44:48.035Z",
+  "lastUpdated": "2026-12-23T05:41:31.080Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -359,16 +359,6 @@
       "link": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
       "pubDate": "Fri, 18 Dec 2026 08:11:06 +0000",
       "summary": "About ISSeP\n\nISSeP (Scientific Institute of Public Service) is a public scientific and technical research institute based in Liège, Wallonia, Belgium.\n\nEstablished in 1990, ISSeP is a leading regional reference laboratory specialising in environmental monitoring, scientific research, risk assessment...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : kreiskrankenhaus-greiz.de",
-      "link": "https://www.ransomware.live/id/a3JlaXNrcmFua2VuaGF1cy1ncmVpei5kZUBpbmNyYW5zb20",
-      "pubDate": "Fri, 18 Dec 2026 06:38:47 +0000",
-      "summary": "Wir, die MitarbeiterInnen der 2022 fusionierten kommunalen Krankenhäuser Greiz und Ronneburg sowie der Tochtergesellschaften sind stolz nach dem gemeinsam erarbeiteten Leitbild zu leben. Wir sehen uns als modernes und leistungsstarkes Gesundheitszentrum im stationären und ambulanten Bereich, auch üb...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
