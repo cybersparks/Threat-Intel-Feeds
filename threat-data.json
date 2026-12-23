@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T05:41:31.080Z",
+  "lastUpdated": "2026-12-23T17:08:34.240Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,36 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Ransomhouse has just published a new victim : B.one Furniture Co., Ltd",
+      "link": "https://www.ransomware.live/id/Qi5vbmUgRnVybml0dXJlIENvLiwgTHRkQHJhbnNvbWhvdXNl",
+      "pubDate": "Wed, 23 Dec 2026 13:35:48 +0000",
+      "summary": "B.one Furniture Co., Ltd. (Dongguan Boyi Furniture Co., Ltd.) is a professional furniture company specializing in product planning, R&D, manufacturing, and customer service. It delivers professional seating and workspace solutions to customers worldwide, serving more than 60 countries and regions. T...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Ransomhouse has just published a new victim : USRobotics",
+      "link": "https://www.ransomware.live/id/VVNSb2JvdGljc0ByYW5zb21ob3VzZQ",
+      "pubDate": "Wed, 23 Dec 2026 11:59:33 +0000",
+      "summary": "USRobotics  is an American manufacturer of computer modems and peripherals, founded in 1984. Now a subsidiary of UNICOM Global, the company specializes in reliable analog and cellular modems, along with remote-access devices for home and small-business use. It is headquartered in Schaumburg, Illinoi...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Ransomhouse has just published a new victim : DOMOSA Decoraciones, C.A.",
+      "link": "https://www.ransomware.live/id/RE9NT1NBIERlY29yYWNpb25lcywgQy5BLkByYW5zb21ob3VzZQ",
+      "pubDate": "Wed, 23 Dec 2026 11:03:15 +0000",
+      "summary": "DOMOSA Decoraciones, C.A. is a Venezuelan company headquartered in Barinas, specializing in the wholesale distribution of cladding and wall coverings, ceramic tile, and floor coverings. According to the industry publication Revista Entre Rayas, the company positions itself as the national market lea...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Incransom has just published a new victim : douglascounty-ne.gov",
       "link": "https://www.ransomware.live/id/ZG91Z2xhc2NvdW50eS1uZS5nb3ZAaW5jcmFuc29t",
       "pubDate": "Tue, 22 Dec 2026 15:11:06 +0000",
@@ -339,26 +369,6 @@
       "link": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw",
       "pubDate": "Sat, 19 Dec 2026 23:31:10 +0000",
       "summary": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fleet, with the domain Administrator bind and the SMTP credentials alongside it. The estate is down an...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Tempest has just published a new victim : MERCURY DRUG CORPORATION",
-      "link": "https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q",
-      "pubDate": "Fri, 18 Dec 2026 22:04:28 +0000",
-      "summary": "TMPST-012. Philippine pharmacy giant's workforce dossier held — 14.7k employees, government IDs, and payroll. Complete export of the ePortal employee database of the Philippines' dominant drugstore chain: 14,675 fully-populated HR records with legal names, home addresses, birth dates, civil status, ...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : issep.be",
-      "link": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
-      "pubDate": "Fri, 18 Dec 2026 08:11:06 +0000",
-      "summary": "About ISSeP\n\nISSeP (Scientific Institute of Public Service) is a public scientific and technical research institute based in Liège, Wallonia, Belgium.\n\nEstablished in 1990, ISSeP is a leading regional reference laboratory specialising in environmental monitoring, scientific research, risk assessment...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
