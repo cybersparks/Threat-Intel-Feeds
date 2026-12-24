@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-24T12:15:10.626Z",
+  "lastUpdated": "2026-12-24T20:30:53.276Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
+    {
+      "title": "CCIJP - 84,944 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/CCIJP",
+      "pubDate": "Thu, 24 Dec 2026 16:26:38 Z",
+      "summary": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum. Responsibl...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "84,944 ",
+        "84,944"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
     {
       "title": "Stanley Black & Decker - 4,571,203 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
@@ -248,22 +261,49 @@
       ],
       "isBreach": true,
       "isRansomware": false
-    },
-    {
-      "title": "Crunchbase - 559,908 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/Crunchbase",
-      "pubDate": "Wed, 14 Oct 2026 06:01:26 Z",
-      "summary": "In January 2026, the private company intelligence platform Crunchbase was targeted in a ShinyHunters \"pay or leak\" extortion attempt. Data allegedly o...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "559,908 ",
-        "559,908"
-      ],
-      "isBreach": true,
-      "isRansomware": false
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Regard Caméra",
+      "link": "https://www.ransomware.live/id/UmVnYXJkIENhbcOpcmFAVmV4eSBSYW5zb213YXJl",
+      "pubDate": "Thu, 24 Dec 2026 18:32:02 +0000",
+      "summary": "French non-profit film association based in Plaisance-du-Touch that runs the FIFFH historical fiction film festival and Festival CitéCiné....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : TUS Network",
+      "link": "https://www.ransomware.live/id/VFVTIE5ldHdvcmtAVmV4eSBSYW5zb213YXJl",
+      "pubDate": "Thu, 24 Dec 2026 18:31:41 +0000",
+      "summary": "Indonesian private internet service provider and IT infrastructure company offering connectivity, fiber, data center, cybersecurity, and hosting services...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : R...",
+      "link": "https://www.ransomware.live/id/Ui4uLkBTaWxlbnRSYW5zb21Hcm91cA",
+      "pubDate": "Thu, 24 Dec 2026 16:48:21 +0000",
+      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Event USA",
+      "link": "https://www.ransomware.live/id/RXZlbnQgVVNBQGluY3JhbnNvbQ",
+      "pubDate": "Thu, 24 Dec 2026 15:09:50 +0000",
+      "summary": "Event USA (www.eventusa.com) sells tickets and arranges trips to NFL games, primarily Green Bay Packers games. The company offers home and road game packages, private suite rentals, and tailgate events, and serves both individual fans and corporate groups.\n\nOne thing to keep in mind, though: custome...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Sanguis has just published a new victim : ISCC / JAROUDI GROUP",
       "link": "https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw",
@@ -379,16 +419,6 @@
       "link": "https://www.ransomware.live/id/U2VuZWNhIEluc3VyYW5jZUBpbmNyYW5zb20",
       "pubDate": "Tue, 22 Dec 2026 01:10:33 +0000",
       "summary": "Seneca Insurance Company, Inc. (сайт senecainsurance.com) - this is an American insurance company that specializes in commercial property and liability insurance for complex and non-standard business risks....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Ransomhouse has just published a new victim : Momentum Textiles & Wallcovering",
-      "link": "https://www.ransomware.live/id/TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U",
-      "pubDate": "Mon, 21 Dec 2026 12:44:35 +0000",
-      "summary": "Momentum Textiles & Wallcovering is the leading supplier of textiles and wallcoverings for the commercial interiors market, headquartered in Irvine, California. The company provides comprehensive design solutions across the hospitality, workplace, healthcare, and education sectors, with a strong foc...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
