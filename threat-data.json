@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T17:09:35.456Z",
+  "lastUpdated": "2026-12-25T23:49:36.576Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : V&A Inc.",
+      "link": "https://www.ransomware.live/id/ViZBIEluYy5AaW5jcmFuc29t",
+      "pubDate": "Fri, 25 Dec 2026 18:28:32 +0000",
+      "summary": "Provider of civil engineering services intended to support infrastructure project delivery. The company offers roadway design, site design, grading design, drainage design, traffic signal design, and construction management, thereby enabling public and private agencies to utilize subsurface intellig...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : Greenfield Industries, Inc.",
       "link": "https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ",
