@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T20:30:53.276Z",
+  "lastUpdated": "2026-12-25T05:34:26.845Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : UniNet",
+      "link": "https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ",
+      "pubDate": "Thu, 24 Dec 2026 23:29:25 +0000",
+      "summary": "Thai government office that runs the national education and research network for universities and colleges....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Regard Caméra",
       "link": "https://www.ransomware.live/id/UmVnYXJkIENhbcOpcmFAVmV4eSBSYW5zb213YXJl",
