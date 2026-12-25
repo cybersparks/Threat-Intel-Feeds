@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T05:34:26.845Z",
+  "lastUpdated": "2026-12-25T17:09:35.456Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,36 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Greenfield Industries, Inc.",
+      "link": "https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ",
+      "pubDate": "Fri, 25 Dec 2026 14:48:28 +0000",
+      "summary": "Founded in 1874 and headquartered in Seneca, South Carolina, Greenfield Industries Inc manufactures and sells drills, taps, end mills, and other cutting tools for a variety of industrial, maintenance, commercial, and construction applications...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Thegentlemen has just published a new victim : Carient",
+      "link": "https://www.ransomware.live/id/Q2FyaWVudEB0aGVnZW50bGVtZW4",
+      "pubDate": "Fri, 25 Dec 2026 14:01:34 +0000",
+      "summary": "carient.com Carient Heart & Vascular, a Manassas, Virginia cardiology group wholly owned by US Health Virginia, was formed in 2013 when Virginia Cardiovascular Care (1997) and Virginia Cardiovascular Associates (1999) merged. President Merdod Ghafouri leads 19 physicians and roughly 19 advanced prac...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : Mantina Quarries and Mantina Concrete",
+      "link": "https://www.ransomware.live/id/TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20",
+      "pubDate": "Fri, 25 Dec 2026 08:10:05 +0000",
+      "summary": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete\nWE HAS COLLECTED SUCH DATA AS: \n- Confidential documents \n- Clients Data \n- NDA \n- Financial data \n- Operations \n- Corporate data \n- Business Agreements \n- Development...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Vexy ransomware has just published a new victim : UniNet",
       "link": "https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ",
       "pubDate": "Thu, 24 Dec 2026 23:29:25 +0000",
@@ -389,46 +419,6 @@
       "link": "https://www.ransomware.live/id/RE9NT1NBIERlY29yYWNpb25lcywgQy5BLkByYW5zb21ob3VzZQ",
       "pubDate": "Wed, 23 Dec 2026 11:03:15 +0000",
       "summary": "DOMOSA Decoraciones, C.A. is a Venezuelan company headquartered in Barinas, specializing in the wholesale distribution of cladding and wall coverings, ceramic tile, and floor coverings. According to the industry publication Revista Entre Rayas, the company positions itself as the national market lea...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : douglascounty-ne.gov",
-      "link": "https://www.ransomware.live/id/ZG91Z2xhc2NvdW50eS1uZS5nb3ZAaW5jcmFuc29t",
-      "pubDate": "Tue, 22 Dec 2026 15:11:06 +0000",
-      "summary": "The Douglas County Department of Corrections promotes public safety by effectively managing individuals in secure custody and Community Corrections by offering programs to prepare individuals to successfully return to society....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Premier Medical Laboratory, Inc",
-      "link": "https://www.ransomware.live/id/UHJlbWllciBNZWRpY2FsIExhYm9yYXRvcnksIEluY0BpbmNyYW5zb20",
-      "pubDate": "Tue, 22 Dec 2026 13:45:55 +0000",
-      "summary": "For over 25 years Premier Medical Laboratory has been providing a plethora of clinical laboratory services with quality and service at the forefront. With a long-standing history of accurate, efficient and reliable services being provided across the northeast Premier Medical Laboratory is your best ...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : L & Co PLT",
-      "link": "https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20",
-      "pubDate": "Tue, 22 Dec 2026 03:13:36 +0000",
-      "summary": "L & Co Plt.\n\nhttps://landco.my\n\nhttps://www.zoominfo.com/c/l--co-accountants/1318385249\n\nTotal leak: 230 GB, 367,387 Files\n\nThe leak includes: Audit documents and Audit Reports, KYC, Passport and ID information for customers,\nInformation on Shareholders and Beneficiaries, Clients' Financial and Conf...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Seneca Insurance",
-      "link": "https://www.ransomware.live/id/U2VuZWNhIEluc3VyYW5jZUBpbmNyYW5zb20",
-      "pubDate": "Tue, 22 Dec 2026 01:10:33 +0000",
-      "summary": "Seneca Insurance Company, Inc. (сайт senecainsurance.com) - this is an American insurance company that specializes in commercial property and liability insurance for complex and non-standard business risks....",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
