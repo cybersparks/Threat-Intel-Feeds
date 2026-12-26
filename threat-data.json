@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T05:29:47.597Z",
+  "lastUpdated": "2026-12-26T16:10:05.027Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,6 +265,16 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : ROLAND BERGER",
+      "link": "https://www.ransomware.live/id/Uk9MQU5EIEJFUkdFUkBTYW5ndWlz",
+      "pubDate": "Sat, 26 Dec 2026 06:55:59 +0000",
+      "summary": "CASE-16. 56 employee contacts · 246 named client and partner references · 64 service pages · 212 open postings · 95 media files · 563 employee name slugs Sector: Strategy consulting. Records: 1,236. Ransom ask: $150,000 (XMR). Status: open. Claimed data: content system: Directus CMS — public origina...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Incransom has just published a new victim : V&A Inc.",
       "link": "https://www.ransomware.live/id/ViZBIEluYy5AaW5jcmFuc29t",
       "pubDate": "Fri, 25 Dec 2026 18:28:32 +0000",
@@ -358,7 +368,7 @@
       "title": "🏴‍☠️ Sanguis has just published a new victim : ISCC / JAROUDI GROUP",
       "link": "https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw",
       "pubDate": "Wed, 23 Dec 2026 22:56:03 +0000",
-      "summary": "CASE-15. 2,772 customers Â· 4,222 contacts Â· 10,683 phone numbers Â· 4,493 emails Â· 80 maintenance contracts (19 Aramco) Â· 11,137 maintenance records Â· 17,509 service lines Â· 881 persons Â· 197 portal accounts Â· 16,245 files Sector: Contracting / Aramco supply chain. Records: 52,212. Ransom as...",
+      "summary": "CASE-15. 2,772 customers · 4,222 contacts · 10,683 phone numbers · 4,493 emails · 80 maintenance contracts (19 Aramco) · 11,137 maintenance records · 17,509 service lines · 881 persons · 197 portal accounts · 16,245 files Sector: Contracting / Aramco supply chain. Records: 52,212. Ransom ask: $250,0...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
@@ -409,26 +419,6 @@
       "link": "https://www.ransomware.live/id/Qi5vbmUgRnVybml0dXJlIENvLiwgTHRkQHJhbnNvbWhvdXNl",
       "pubDate": "Wed, 23 Dec 2026 13:35:48 +0000",
       "summary": "B.one Furniture Co., Ltd. (Dongguan Boyi Furniture Co., Ltd.) is a professional furniture company specializing in product planning, R&D, manufacturing, and customer service. It delivers professional seating and workspace solutions to customers worldwide, serving more than 60 countries and regions. T...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Ransomhouse has just published a new victim : USRobotics",
-      "link": "https://www.ransomware.live/id/VVNSb2JvdGljc0ByYW5zb21ob3VzZQ",
-      "pubDate": "Wed, 23 Dec 2026 11:59:33 +0000",
-      "summary": "USRobotics  is an American manufacturer of computer modems and peripherals, founded in 1984. Now a subsidiary of UNICOM Global, the company specializes in reliable analog and cellular modems, along with remote-access devices for home and small-business use. It is headquartered in Schaumburg, Illinoi...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Ransomhouse has just published a new victim : DOMOSA Decoraciones, C.A.",
-      "link": "https://www.ransomware.live/id/RE9NT1NBIERlY29yYWNpb25lcywgQy5BLkByYW5zb21ob3VzZQ",
-      "pubDate": "Wed, 23 Dec 2026 11:03:15 +0000",
-      "summary": "DOMOSA Decoraciones, C.A. is a Venezuelan company headquartered in Barinas, specializing in the wholesale distribution of cladding and wall coverings, ceramic tile, and floor coverings. According to the industry publication Revista Entre Rayas, the company positions itself as the national market lea...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
