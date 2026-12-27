@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T05:18:29.104Z",
+  "lastUpdated": "2026-12-27T16:52:17.232Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -309,66 +309,6 @@
       "link": "https://www.ransomware.live/id/TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20",
       "pubDate": "Fri, 25 Dec 2026 08:10:05 +0000",
       "summary": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete\nWE HAS COLLECTED SUCH DATA AS: \n- Confidential documents \n- Clients Data \n- NDA \n- Financial data \n- Operations \n- Corporate data \n- Business Agreements \n- Development...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : UniNet",
-      "link": "https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ",
-      "pubDate": "Thu, 24 Dec 2026 23:29:25 +0000",
-      "summary": "Thai government office that runs the national education and research network for universities and colleges....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : Regard Caméra",
-      "link": "https://www.ransomware.live/id/UmVnYXJkIENhbcOpcmFAVmV4eSBSYW5zb213YXJl",
-      "pubDate": "Thu, 24 Dec 2026 18:32:02 +0000",
-      "summary": "French non-profit film association based in Plaisance-du-Touch that runs the FIFFH historical fiction film festival and Festival CitéCiné....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Vexy ransomware has just published a new victim : TUS Network",
-      "link": "https://www.ransomware.live/id/VFVTIE5ldHdvcmtAVmV4eSBSYW5zb213YXJl",
-      "pubDate": "Thu, 24 Dec 2026 18:31:41 +0000",
-      "summary": "Indonesian private internet service provider and IT infrastructure company offering connectivity, fiber, data center, cybersecurity, and hosting services...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Silentransomgroup has just published a new victim : R...",
-      "link": "https://www.ransomware.live/id/Ui4uLkBTaWxlbnRSYW5zb21Hcm91cA",
-      "pubDate": "Thu, 24 Dec 2026 16:48:21 +0000",
-      "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Event USA",
-      "link": "https://www.ransomware.live/id/RXZlbnQgVVNBQGluY3JhbnNvbQ",
-      "pubDate": "Thu, 24 Dec 2026 15:09:50 +0000",
-      "summary": "Event USA (www.eventusa.com) sells tickets and arranges trips to NFL games, primarily Green Bay Packers games. The company offers home and road game packages, private suite rentals, and tailgate events, and serves both individual fans and corporate groups.\n\nOne thing to keep in mind, though: custome...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Sanguis has just published a new victim : ISCC / JAROUDI GROUP",
-      "link": "https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw",
-      "pubDate": "Wed, 23 Dec 2026 22:56:03 +0000",
-      "summary": "CASE-15. 2,772 customers · 4,222 contacts · 10,683 phone numbers · 4,493 emails · 80 maintenance contracts (19 Aramco) · 11,137 maintenance records · 17,509 service lines · 881 persons · 197 portal accounts · 16,245 files Sector: Contracting / Aramco supply chain. Records: 52,212. Ransom ask: $250,0...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
