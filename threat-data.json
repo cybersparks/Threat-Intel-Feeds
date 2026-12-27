@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T16:52:17.232Z",
+  "lastUpdated": "2026-12-27T23:38:07.092Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -289,26 +289,6 @@
       "link": "https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ",
       "pubDate": "Fri, 25 Dec 2026 14:48:28 +0000",
       "summary": "Founded in 1874 and headquartered in Seneca, South Carolina, Greenfield Industries Inc manufactures and sells drills, taps, end mills, and other cutting tools for a variety of industrial, maintenance, commercial, and construction applications...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Thegentlemen has just published a new victim : Carient",
-      "link": "https://www.ransomware.live/id/Q2FyaWVudEB0aGVnZW50bGVtZW4",
-      "pubDate": "Fri, 25 Dec 2026 14:01:34 +0000",
-      "summary": "carient.com Carient Heart & Vascular, a Manassas, Virginia cardiology group wholly owned by US Health Virginia, was formed in 2013 when Virginia Cardiovascular Care (1997) and Virginia Cardiovascular Associates (1999) merged. President Merdod Ghafouri leads 19 physicians and roughly 19 advanced prac...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Mantina Quarries and Mantina Concrete",
-      "link": "https://www.ransomware.live/id/TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20",
-      "pubDate": "Fri, 25 Dec 2026 08:10:05 +0000",
-      "summary": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete\nWE HAS COLLECTED SUCH DATA AS: \n- Confidential documents \n- Clients Data \n- NDA \n- Financial data \n- Operations \n- Corporate data \n- Business Agreements \n- Development...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
