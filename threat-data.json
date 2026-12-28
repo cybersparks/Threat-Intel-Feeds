@@ -1,7 +1,33 @@
 {
-  "lastUpdated": "2026-12-28T05:49:34.012Z",
+  "lastUpdated": "2026-12-28T20:42:04.784Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
+    {
+      "title": "Leaked.cx - 327,296 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/LeakedCx",
+      "pubDate": "Mon, 28 Dec 2026 14:36:58 Z",
+      "summary": "In December 2026, the unreleased music forum Leaked.cx suffered a data breach when an attacker copied its entire database. The data was subsequently p...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "327,296 ",
+        "327,296"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
+    {
+      "title": "Mouvement Réformateur - 57,678 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/MR",
+      "pubDate": "Mon, 28 Dec 2026 12:28:49 Z",
+      "summary": "On Christmas Day 2026, Belgian political party Mouvement Réformateur (MR) suffered a data breach. A group calling itself GoonSec subsequently set up a...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "57,678 ",
+        "57,678"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
     {
       "title": "CCIJP - 84,944 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/CCIJP",
@@ -232,32 +258,6 @@
       "breachCount": [
         "345,439 ",
         "345,439"
-      ],
-      "isBreach": true,
-      "isRansomware": false
-    },
-    {
-      "title": "Assurance Retraite - 70,372 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/AssuranceRetraite",
-      "pubDate": "Tue, 20 Oct 2026 02:29:36 Z",
-      "summary": "In September 2024, the French national pension fund Assurance Retraite suffered a data breach affecting approximately 370k assistance beneficiaries. T...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "70,372 ",
-        "70,372"
-      ],
-      "isBreach": true,
-      "isRansomware": false
-    },
-    {
-      "title": "Gîtes de France - 117,574 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/GitesDeFrance",
-      "pubDate": "Sun, 18 Oct 2026 04:50:13 Z",
-      "summary": "In May 2026, the French holiday rental network Gîtes de France suffered a data breach affecting some of its departmental branches. The incident expose...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "117,574 ",
-        "117,574"
       ],
       "isBreach": true,
       "isRansomware": false
