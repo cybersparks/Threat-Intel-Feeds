@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T23:38:07.092Z",
+  "lastUpdated": "2026-12-28T05:49:34.012Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Incransom has just published a new victim : GC Biopharma",
+      "link": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ",
+      "pubDate": "Mon, 28 Dec 2026 02:06:37 +0000",
+      "summary": "Total Data: 1.72 TB: 2,391,157 Files, 8,252 Folders\n\nDocuments relating to: Alyglo GreenGene F, GC1134A / HM15421, GC1130, GC4006A (mCOVID) Lipid and other projects.\n\nThe data includes: Incident Test Report, CTD and CMC, GMP, SOP, DMF, RWD and a lot of other documentation....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Sanguis has just published a new victim : ROLAND BERGER",
       "link": "https://www.ransomware.live/id/Uk9MQU5EIEJFUkdFUkBTYW5ndWlz",
