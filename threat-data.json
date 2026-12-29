@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T06:48:53.088Z",
+  "lastUpdated": "2026-12-29T17:49:59.839Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -265,40 +265,20 @@
   ],
   "ransomware": [
     {
+      "title": "🏴‍☠️ Sanguis has just published a new victim : SIRA KVINA",
+      "link": "https://www.ransomware.live/id/U0lSQSBLVklOQUBTYW5ndWlz",
+      "pubDate": "Tue, 29 Dec 2026 11:56:47 +0000",
+      "summary": "CASE-17. 9 hydropower plants · 16 turbines · 38,320 signals · 37,566 live attributes · 172,591 rows · 69.1 MB raw Sector: Hydropower / SCADA. Records: 172,591. Ransom ask: 69.1 MB (XMR). Status: open. Claimed data: system: Production SCADA historian — PostgreSQL 15.5 on Windows, full FDB signal laye...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
       "title": "🏴‍☠️ Incransom has just published a new victim : GC Biopharma",
       "link": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ",
       "pubDate": "Mon, 28 Dec 2026 02:06:37 +0000",
       "summary": "Total Data: 1.72 TB: 2,391,157 Files, 8,252 Folders\n\nDocuments relating to: Alyglo GreenGene F, GC1134A / HM15421, GC1130, GC4006A (mCOVID) Lipid and other projects.\n\nThe data includes: Incident Test Report, CTD and CMC, GMP, SOP, DMF, RWD and a lot of other documentation....",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Sanguis has just published a new victim : ROLAND BERGER",
-      "link": "https://www.ransomware.live/id/Uk9MQU5EIEJFUkdFUkBTYW5ndWlz",
-      "pubDate": "Sat, 26 Dec 2026 06:55:59 +0000",
-      "summary": "CASE-16. 56 employee contacts · 246 named client and partner references · 64 service pages · 212 open postings · 95 media files · 563 employee name slugs Sector: Strategy consulting. Records: 1,236. Ransom ask: $150,000 (XMR). Status: open. Claimed data: content system: Directus CMS — public origina...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : V&A Inc.",
-      "link": "https://www.ransomware.live/id/ViZBIEluYy5AaW5jcmFuc29t",
-      "pubDate": "Fri, 25 Dec 2026 18:28:32 +0000",
-      "summary": "Provider of civil engineering services intended to support infrastructure project delivery. The company offers roadway design, site design, grading design, drainage design, traffic signal design, and construction management, thereby enabling public and private agencies to utilize subsurface intellig...",
-      "source": "Ransomware Live (Ransomware)",
-      "breachCount": "N/A",
-      "isBreach": false,
-      "isRansomware": true
-    },
-    {
-      "title": "🏴‍☠️ Incransom has just published a new victim : Greenfield Industries, Inc.",
-      "link": "https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ",
-      "pubDate": "Fri, 25 Dec 2026 14:48:28 +0000",
-      "summary": "Founded in 1874 and headquartered in Seneca, South Carolina, Greenfield Industries Inc manufactures and sells drills, taps, end mills, and other cutting tools for a variety of industrial, maintenance, commercial, and construction applications...",
       "source": "Ransomware Live (Ransomware)",
       "breachCount": "N/A",
       "isBreach": false,
