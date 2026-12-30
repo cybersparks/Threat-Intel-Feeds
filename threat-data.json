@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-30T12:39:54.917Z",
+  "lastUpdated": "2026-12-30T21:09:54.501Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
+    {
+      "title": "Vail Resorts - 8,945,406 breached accounts",
+      "link": "https://haveibeenpwned.com/Breach/Vail",
+      "pubDate": "Wed, 30 Dec 2026 14:30:42 Z",
+      "summary": "In December 2026, ski resort operator Vail Resorts confirmed a data breach. The company had been named by the Inception extortion group, which subsequ...",
+      "source": "Have I Been Pwned",
+      "breachCount": [
+        "8,945,406 ",
+        "8,945,406"
+      ],
+      "isBreach": true,
+      "isRansomware": false
+    },
     {
       "title": "Leaked.cx - 327,296 breached accounts",
       "link": "https://haveibeenpwned.com/Breach/LeakedCx",
@@ -245,19 +258,6 @@
       "breachCount": [
         "850,537 ",
         "850,537"
-      ],
-      "isBreach": true,
-      "isRansomware": false
-    },
-    {
-      "title": "AfD - 345,439 breached accounts",
-      "link": "https://haveibeenpwned.com/Breach/AfD",
-      "pubDate": "Tue, 27 Oct 2026 07:01:06 Z",
-      "summary": "In September 2026, the German political party Alternative für Deutschland (AfD) suffered a data breach which exposed 345k unique email addresses. The ...",
-      "source": "Have I Been Pwned",
-      "breachCount": [
-        "345,439 ",
-        "345,439"
       ],
       "isBreach": true,
       "isRansomware": false
