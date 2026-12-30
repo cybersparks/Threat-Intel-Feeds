@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T01:15:55.408Z",
+  "lastUpdated": "2026-12-30T12:39:54.917Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Kodot has just published a new victim : mpwt.gov.kh",
+      "link": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q",
+      "pubDate": "Wed, 30 Dec 2026 10:55:13 +0000",
+      "summary": "Cambodia’s Ministry of Public Works and Transport. It provides information, news, and online services related to vehicle registration, driving licenses, transportation, road infrastructure, and public works.\n\nThere are about 2.4 million people in here, with their names in both Khmer and English, the...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Sanguis has just published a new victim : SIRA KVINA",
       "link": "https://www.ransomware.live/id/U0lSQSBLVklOQUBTYW5ndWlz",
