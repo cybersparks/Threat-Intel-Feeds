@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T05:54:00.566Z",
+  "lastUpdated": "2026-12-31T17:46:33.488Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,16 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Kodot has just published a new victim : medsimple.com",
+      "link": "https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA",
+      "pubDate": "Thu, 31 Dec 2026 16:53:41 +0000",
+      "summary": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams.\n\nThis database c...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Kodot has just published a new victim : mpwt.gov.kh",
       "link": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q",
