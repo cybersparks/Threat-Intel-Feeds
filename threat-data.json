@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T13:29:20.237Z",
+  "lastUpdated": "2027-01-01T21:38:41.220Z",
   "sourceName": "HIBP + Ransomware Intel",
   "breaches": [
     {
@@ -264,6 +264,56 @@
     }
   ],
   "ransomware": [
+    {
+      "title": "🏴‍☠️ Bluewhale has just published a new victim : Population Foundation of India (PFI) nrhmcommunityaction.org",
+      "link": "https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ",
+      "pubDate": "Fri, 01 Jan 2027 17:45:38 +0000",
+      "summary": "One of these Indian government sites got taken down by the BlueWhale ransomware group — how noble... a government website running a pirated/nulled WordPress install. $500,000 is too little for this royalty. The new fee is $7,500,000......",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Bluewhale has just published a new victim : Mainware Technologies - mainware.co.za",
+      "link": "https://www.ransomware.live/id/TWFpbndhcmUgVGVjaG5vbG9naWVzIC0gbWFpbndhcmUuY28uemFAQmx1ZVdoYWxl",
+      "pubDate": "Fri, 01 Jan 2027 17:45:31 +0000",
+      "summary": "This company is in absolute shambles following a vulnerability that recently caused the souls of countless servers to ascend.\nBeacon was deployed across 100+ devices, and a RustDesk peer with access to all of them was completely compromised. Private keys and all necessary credentials were stolen, wh...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Bluewhale has just published a new victim : MagnitTeam",
+      "link": "https://www.ransomware.live/id/TWFnbml0VGVhbUBCbHVlV2hhbGU",
+      "pubDate": "Fri, 01 Jan 2027 17:45:29 +0000",
+      "summary": "Data was exfiltrated after deploying a Beacon through a vulnerable service running on the server. First, PostgresSQL database data was extracted. Then, by compromising the keys, the attackers gained access to data stored in Google Cloud.\nThe stolen data included all user information: phone numbers, ...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Bluewhale has just published a new victim : Textil Firm - grabasa.mx",
+      "link": "https://www.ransomware.live/id/VGV4dGlsIEZpcm0gLSBncmFiYXNhLm14QEJsdWVXaGFsZQ",
+      "pubDate": "Fri, 01 Jan 2027 17:45:27 +0000",
+      "summary": "This company argued with us over refusing to pay the ransom. We should not have had to put up with such a dishonorable act... Therefore, we have sent all of this data to DarkForums, Satanic Cloud, and the email addresses of well-known ransomware groups. Nobody gets to make fools of us, sir. The webs...",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
+    {
+      "title": "🏴‍☠️ Bluewhale has just published a new victim : icomuni.cat - ICOMUNICAT",
+      "link": "https://www.ransomware.live/id/aWNvbXVuaS5jYXQgLSBJQ09NVU5JQ0FUQEJsdWVXaGFsZQ",
+      "pubDate": "Fri, 01 Jan 2027 17:45:25 +0000",
+      "summary": "The website's entire database has been compromised and its data has been stolen through a misconfigured MariaDB database. If the ransom is not paid, all stolen data will be publicly released on DarkForums for free. Government complaints and customer complaint initiatives have now begun....",
+      "source": "Ransomware Live (Ransomware)",
+      "breachCount": "N/A",
+      "isBreach": false,
+      "isRansomware": true
+    },
     {
       "title": "🏴‍☠️ Incransom has just published a new victim : DFD Russell Medical",
       "link": "https://www.ransomware.live/id/REZEIFJ1c3NlbGwgTWVkaWNhbEBpbmNyYW5zb20",
